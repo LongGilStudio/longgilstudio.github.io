@@ -25,6 +25,14 @@ SUPPORTED_LANGS = (
     "vi", "en", "fr", "it", "de", "es", "pl",
     "pt-BR", "pt-PT", "ko", "ru", "ja", "tr", "zh-CN", "zh-TW"
 )
+LOCALIZED_IMG_SUFFIX_RE = re.compile(
+    r"-(?:vi|en|fr|it|de|es|pl|pt-br|pt-pt|ko|ru|ja|tr|zh-cn|zh-tw)(?=\.(?:png|jpe?g|webp|svg)$)",
+    re.IGNORECASE,
+)
+
+
+def _normalize_localized_img(path: str) -> str:
+    return LOCALIZED_IMG_SUFFIX_RE.sub("", path)
 NEW_LANG_SUFFIXES = {
     lang: f"-{lang.lower()}.md"
     for lang in SUPPORTED_LANGS
@@ -197,7 +205,9 @@ def compare_with_vi_source(post_fm, post_lines, post_body_start, vi_path: Path, 
         )
 
     # 5. Images parity
-    if p_struct["images"] != v_struct["images"]:
+    p_imgs = [_normalize_localized_img(x) for x in p_struct["images"]]
+    v_imgs = [_normalize_localized_img(x) for x in v_struct["images"]]
+    if p_imgs != v_imgs:
         errors.append(
             f"L1: Danh sách/thứ tự ảnh không khớp 1-1 với bản VI "
             f"(bản dịch={p_struct['images']} vs VI={v_struct['images']})"
