@@ -34,6 +34,8 @@
 
   var UI_COPY = {
     en: {
+      bannerText: "GilongWorld — Our homegrown Sci-Fi Action RPG is officially on Steam!",
+      bannerDismissAria: "Dismiss announcement",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Indie Action RPG with Alchemy, Creature Taming & Base Building — engineered in Unity 6.",
       sidebarSteam: "🎮 Wishlist on Steam",
@@ -51,6 +53,8 @@
       newer: "Newer"
     },
     vi: {
+      bannerText: "GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam đã có mặt trên Steam!",
+      bannerDismissAria: "Đóng thông báo",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Game hành động nhập vai kết hợp luyện dược, thuần hóa sinh vật & xây căn cứ trên Unity 6.",
       sidebarSteam: "🎮 Wishlist Steam",
@@ -68,6 +72,8 @@
       newer: "Mới hơn"
     },
     fr: {
+      bannerText: "GilongWorld — Notre Action-RPG Sci-Fi indépendant est officiellement sur Steam !",
+      bannerDismissAria: "Fermer l'annonce",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indépendant mêlant alchimie, dressage de créatures et construction de base sous Unity 6.",
       sidebarSteam: "🎮 Liste de souhaits Steam",
@@ -85,6 +91,8 @@
       newer: "Plus récent"
     },
     it: {
+      bannerText: "GilongWorld — Il nostro Action-RPG Sci-Fi indipendente è ufficialmente su Steam!",
+      bannerDismissAria: "Chiudi annuncio",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie con alchimia, addestramento creature e costruzione basi — sviluppato in Unity 6.",
       sidebarSteam: "🎮 Lista desideri Steam",
@@ -102,6 +110,8 @@
       newer: "Successivo"
     },
     de: {
+      bannerText: "GilongWorld — Unser Sci-Fi-Action-RPG aus Vietnam ist offiziell auf Steam!",
+      bannerDismissAria: "Hinweis schließen",
       badge: "Sci-Fi-ARPG",
       sidebarDesc: "Indie-Action-RPG mit Alchemie, Kreaturenzähmung & Basisbau — entwickelt mit Unity 6.",
       sidebarSteam: "🎮 Auf Steam wünschen",
@@ -119,6 +129,8 @@
       newer: "Neuer"
     },
     es: {
+      bannerText: "¡GilongWorld — Nuestro Action-RPG de ciencia ficción ya está oficialmente en Steam!",
+      bannerDismissAria: "Cerrar anuncio",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie con alquimia, doma de criaturas y construcción de bases — desarrollado en Unity 6.",
       sidebarSteam: "🎮 Lista de deseados Steam",
@@ -136,6 +148,8 @@
       newer: "Siguiente"
     },
     pl: {
+      bannerText: "GilongWorld — Nasze autorskie Sci-Fi Action RPG jest już oficjalnie na Steam!",
+      bannerDismissAria: "Zamknij powiadomienie",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Niezależne Action-RPG z alchemią, oswajaniem stworzeń i budową bazy — tworzone w Unity 6.",
       sidebarSteam: "🎮 Lista życzeń Steam",
@@ -153,6 +167,8 @@
       newer: "Nowszy"
     },
     "pt-BR": {
+      bannerText: "GilongWorld — Nosso Action-RPG Sci-Fi indie já está oficialmente no Steam!",
+      bannerDismissAria: "Fechar aviso",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie com alquimia, doma de criaturas e construção de base — desenvolvido em Unity 6.",
       sidebarSteam: "🎮 Lista de desejos Steam",
@@ -170,6 +186,8 @@
       newer: "Mais recente"
     },
     "pt-PT": {
+      bannerText: "GilongWorld — O nosso Action-RPG Sci-Fi independente já está oficialmente no Steam!",
+      bannerDismissAria: "Fechar anúncio",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie com alquimia, domesticação de criaturas e construção de base — desenvolvido em Unity 6.",
       sidebarSteam: "🎮 Lista de desejos Steam",
@@ -187,6 +205,8 @@
       newer: "Mais recente"
     },
     ko: {
+      bannerText: "GilongWorld — 우리의 SF 액션 RPG가 Steam에 공식 등록되었습니다!",
+      bannerDismissAria: "공지 닫기",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "연금술, 크리처 길들이기 & 기지 건설을 결합한 인디 액션 RPG — Unity 6 기반 개발.",
       sidebarSteam: "🎮 Steam 찜하기",
@@ -204,6 +224,8 @@
       newer: "다음 글"
     },
     ru: {
+      bannerText: "GilongWorld — Наша авторская научно-фантастическая Action-RPG уже официально в Steam!",
+      bannerDismissAria: "Закрыть объявление",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Инди Action-RPG с алхимией, приручением существ и строительством базы на движке Unity 6.",
       sidebarSteam: "🎮 В желаемое Steam",
@@ -221,6 +243,8 @@
       newer: "Новее"
     },
     ja: {
+      bannerText: "GilongWorld — ベトナム発のSci-FiアクションRPGがSteamに正式登場！",
+      bannerDismissAria: "お知らせを閉じる",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "錬金術・クリーチャー調教・拠点建設を融合したインディーアクションRPG — Unity 6で開発。",
       sidebarSteam: "🎮 Steamウィッシュリスト",
@@ -238,6 +262,8 @@
       newer: "新しい記事"
     },
     tr: {
+      bannerText: "GilongWorld — Bağımsız Bilim Kurgu Aksiyon RPG oyunumuz resmen Steam’de!",
+      bannerDismissAria: "Duyuruyu kapat",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Simya, yaratık evcilleştirme ve üs kurma içeren bağımsız Aksiyon RPG — Unity 6 ile geliştirildi.",
       sidebarSteam: "🎮 Steam İstek Listesi",
@@ -255,6 +281,8 @@
       newer: "Sonraki"
     },
     "zh-CN": {
+      bannerText: "GilongWorld — 我们自主开发的科幻动作 RPG 已正式登陆 Steam！",
+      bannerDismissAria: "关闭公告",
       badge: "科幻 ARPG",
       sidebarDesc: "融合炼金术、异兽驯服与基地建设的独立动作 RPG —— 基于 Unity 6 引擎打造。",
       sidebarSteam: "🎮 Steam 愿望单",
@@ -272,6 +300,8 @@
       newer: "下一篇"
     },
     "zh-TW": {
+      bannerText: "GilongWorld — 我們自主開發的科幻動作 RPG 已正式登陸 Steam！",
+      bannerDismissAria: "關閉公告",
       badge: "科幻 ARPG",
       sidebarDesc: "融合煉金術、異獸馴服與基地建設的獨立動作 RPG —— 基於 Unity 6 引擎打造。",
       sidebarSteam: "🎮 Steam 願望清單",
@@ -551,6 +581,7 @@
     syncSwitcherButtons();
     applyLanguageFilter();
     updateSidebarCardText();
+    updateTopBannerText();
   }
 
   function filterCollectionList(selector, linkSelector) {
@@ -1065,6 +1096,327 @@
     }
   }
 
+  var BANNER_COLOR_VARS = {
+    bg: "--lgs-banner-bg",
+    border: "--lgs-banner-border",
+    shadow: "--lgs-banner-shadow",
+    text: "--lgs-banner-text",
+    badge_color: "--lgs-banner-badge-color",
+    badgeColor: "--lgs-banner-badge-color",
+    badge_bg: "--lgs-banner-badge-bg",
+    badgeBg: "--lgs-banner-badge-bg",
+    badge_border: "--lgs-banner-badge-border",
+    badgeBorder: "--lgs-banner-badge-border",
+    cta_bg: "--lgs-banner-cta-bg",
+    ctaBg: "--lgs-banner-cta-bg",
+    cta_bg_hover: "--lgs-banner-cta-bg-hover",
+    ctaBgHover: "--lgs-banner-cta-bg-hover",
+    cta_border: "--lgs-banner-cta-border",
+    ctaBorder: "--lgs-banner-cta-border",
+    cta_border_hover: "--lgs-banner-cta-border-hover",
+    ctaBorderHover: "--lgs-banner-cta-border-hover",
+    cta_text: "--lgs-banner-cta-text",
+    ctaText: "--lgs-banner-cta-text",
+    cta_shadow: "--lgs-banner-cta-shadow",
+    ctaShadow: "--lgs-banner-cta-shadow",
+    cta_shadow_hover: "--lgs-banner-cta-shadow-hover",
+    ctaShadowHover: "--lgs-banner-cta-shadow-hover",
+    close_color: "--lgs-banner-close-color",
+    closeColor: "--lgs-banner-close-color",
+    close_hover_color: "--lgs-banner-close-hover-color",
+    closeHoverColor: "--lgs-banner-close-hover-color",
+    close_hover_bg: "--lgs-banner-close-hover-bg",
+    closeHoverBg: "--lgs-banner-close-hover-bg",
+    close_hover_border: "--lgs-banner-close-hover-border",
+    closeHoverBorder: "--lgs-banner-close-hover-border"
+  };
+
+  var ALL_BANNER_CSS_VARS = [];
+  Object.keys(BANNER_COLOR_VARS).forEach(function (k) {
+    var cssVar = BANNER_COLOR_VARS[k];
+    if (ALL_BANNER_CSS_VARS.indexOf(cssVar) === -1) {
+      ALL_BANNER_CSS_VARS.push(cssVar);
+    }
+  });
+
+  function isDarkModeActive() {
+    var root = document.documentElement;
+    var bsTheme = root.getAttribute("data-bs-theme");
+    if (bsTheme === "dark") return true;
+    if (bsTheme === "light") return false;
+    var modeAttr = root.getAttribute("data-mode");
+    if (modeAttr === "dark") return true;
+    if (modeAttr === "light") return false;
+    try {
+      return Boolean(window.matchMedia && window.matchMedia("(prefers-color-scheme: dark)").matches);
+    } catch (_) {
+      return false;
+    }
+  }
+
+  function applyTokenMap(el, map) {
+    if (!map || typeof map !== "object") return;
+    Object.keys(map).forEach(function (token) {
+      var cssVar = BANNER_COLOR_VARS[token];
+      var value = map[token];
+      if (cssVar && typeof value === "string" && value.trim()) {
+        el.style.setProperty(cssVar, value.trim());
+      }
+    });
+  }
+
+  function applyTopBannerCustomColors(bannerEl, bannerCfg) {
+    if (!bannerEl) return;
+    ALL_BANNER_CSS_VARS.forEach(function (cssVar) {
+      bannerEl.style.removeProperty(cssVar);
+    });
+    var overrides = (bannerCfg && (bannerCfg.custom_colors || bannerCfg.customColors)) || null;
+    if (!overrides || typeof overrides !== "object") return;
+    applyTokenMap(bannerEl, overrides);
+    var modeKey = isDarkModeActive() ? "dark" : "light";
+    if (overrides[modeKey] && typeof overrides[modeKey] === "object") {
+      applyTokenMap(bannerEl, overrides[modeKey]);
+    }
+  }
+
+  function getTopBannerConfig() {
+    var raw = config.topBanner || {};
+    var gw = config.gilongworld || {};
+    var rawUtm = raw.utm || {};
+    return {
+      enabled: raw.enabled !== false,
+      storage_key: raw.storage_key || raw.storageKey || "devlog_top_banner_dismissed_v1",
+      badge_text: raw.badge_text || raw.badgeText || "★ STEAM",
+      cta_label: raw.cta_label || raw.ctaLabel || "Wishlist GilongWorld on Steam →",
+      cta_base_url: raw.cta_base_url || raw.ctaBaseUrl || gw.steam_url || "https://store.steampowered.com/app/4615990/GilongWorld/",
+      utm: {
+        source: rawUtm.source || "devlog",
+        medium: rawUtm.medium || "top_banner",
+        campaign: rawUtm.campaign || "steam_wishlist"
+      },
+      theme_preset: raw.theme_preset || raw.themePreset || "devlog",
+      custom_colors: raw.custom_colors || raw.customColors || null
+    };
+  }
+
+  function buildTopBannerCtaUrl(bannerCfg, lang) {
+    var base = bannerCfg.cta_base_url || "https://store.steampowered.com/app/4615990/GilongWorld/";
+    var utm = bannerCfg.utm || {};
+    try {
+      var u = new URL(base, window.location.origin);
+      u.searchParams.set("utm_source", utm.source || "devlog");
+      u.searchParams.set("utm_medium", utm.medium || "top_banner");
+      u.searchParams.set("utm_campaign", utm.campaign || "steam_wishlist");
+      u.searchParams.set("utm_content", lang || activeLang);
+      return u.toString();
+    } catch (_) {
+      var sep = base.indexOf("?") === -1 ? "?" : "&";
+      return (
+        base +
+        sep +
+        "utm_source=" + encodeURIComponent(utm.source || "devlog") +
+        "&utm_medium=" + encodeURIComponent(utm.medium || "top_banner") +
+        "&utm_campaign=" + encodeURIComponent(utm.campaign || "steam_wishlist") +
+        "&utm_content=" + encodeURIComponent(lang || activeLang)
+      );
+    }
+  }
+
+  function setRootBannerHeight(px) {
+    document.documentElement.style.setProperty("--lgs-banner-height", Math.max(0, Math.round(px)) + "px");
+  }
+
+  var bannerCleanupFns = [];
+
+  function runBannerCleanup() {
+    while (bannerCleanupFns.length) {
+      var fn = bannerCleanupFns.pop();
+      try {
+        fn();
+      } catch (_) {}
+    }
+  }
+
+  function syncTopBannerHeight() {
+    var shell = document.getElementById("lgs-top-banner-shell");
+    var bannerEl = document.getElementById("lgs-top-banner");
+    if (!shell || !bannerEl || shell.classList.contains("is-dismissing")) {
+      setRootBannerHeight(0);
+      return;
+    }
+    setRootBannerHeight(bannerEl.getBoundingClientRect().height);
+  }
+
+  function updateTopBannerText() {
+    var bannerEl = document.getElementById("lgs-top-banner");
+    if (!bannerEl) return;
+    var bannerCfg = getTopBannerConfig();
+    var copy = getCopy(activeLang);
+    var textEl = bannerEl.querySelector(".lgs-banner-text");
+    var ctaEl = bannerEl.querySelector(".lgs-banner-cta");
+    var closeBtn = bannerEl.querySelector(".lgs-banner-close");
+    if (textEl) textEl.textContent = copy.bannerText;
+    if (ctaEl) ctaEl.href = buildTopBannerCtaUrl(bannerCfg, activeLang);
+    if (closeBtn) closeBtn.setAttribute("aria-label", copy.bannerDismissAria);
+    syncTopBannerHeight();
+  }
+
+  function injectTopBanner() {
+    var bannerCfg = getTopBannerConfig();
+    if (!bannerCfg.enabled) {
+      setRootBannerHeight(0);
+      return;
+    }
+
+    var dismissed = false;
+    try {
+      dismissed = window.sessionStorage.getItem(bannerCfg.storage_key) === "1";
+    } catch (_) {}
+    if (dismissed) {
+      setRootBannerHeight(0);
+      return;
+    }
+
+    if (document.getElementById("lgs-top-banner-shell") || !document.body) return;
+
+    var copy = getCopy(activeLang);
+
+    var shell = document.createElement("div");
+    shell.id = "lgs-top-banner-shell";
+    shell.className = "lgs-top-banner-shell";
+
+    var collapse = document.createElement("div");
+    collapse.className = "lgs-top-banner-collapse";
+
+    var banner = document.createElement("div");
+    banner.id = "lgs-top-banner";
+    banner.className = "lgs-top-banner";
+    banner.setAttribute("data-banner-theme", bannerCfg.theme_preset);
+    banner.setAttribute("role", "region");
+    banner.setAttribute("aria-label", "GilongWorld Steam Announcement");
+
+    var inner = document.createElement("div");
+    inner.className = "lgs-banner-inner";
+
+    var badge = document.createElement("span");
+    badge.className = "lgs-banner-badge";
+    badge.setAttribute("dir", "ltr");
+    badge.textContent = bannerCfg.badge_text;
+
+    var textSpan = document.createElement("span");
+    textSpan.className = "lgs-banner-text";
+    textSpan.textContent = copy.bannerText;
+
+    var ctaLink = document.createElement("a");
+    ctaLink.className = "lgs-banner-cta";
+    ctaLink.href = buildTopBannerCtaUrl(bannerCfg, activeLang);
+    ctaLink.target = "_blank";
+    ctaLink.rel = "noopener noreferrer";
+    ctaLink.setAttribute("dir", "ltr");
+    ctaLink.innerHTML =
+      '<svg class="lgs-banner-steam-icon" xmlns="http://www.w3.org/2000/svg" width="14" height="14" fill="currentColor" viewBox="0 0 16 16" aria-hidden="true" focusable="false">' +
+        '<path d="M.329 10.333A8.01 8.01 0 0 0 7.99 16C12.414 16 16 12.418 16 8s-3.586-8-8.009-8A8.006 8.006 0 0 0 0 7.468l.003.006 4.304 1.769A2.2 2.2 0 0 1 5.62 8.88l1.96-2.844-.001-.04a3.046 3.046 0 0 1 3.042-3.043 3.046 3.046 0 0 1 3.042 3.043 3.047 3.047 0 0 1-3.111 3.044l-2.804 2a2.223 2.223 0 0 1-3.075 2.11 2.22 2.22 0 0 1-1.312-1.568L.33 10.333Z"/>' +
+        '<path d="M4.868 12.683a1.715 1.715 0 0 0 1.318-3.165 1.7 1.7 0 0 0-1.263-.02l1.023.424a1.261 1.261 0 1 1-.97 2.33l-.99-.41a1.7 1.7 0 0 0 .882.84Zm3.726-6.687a2.03 2.03 0 0 0 2.027 2.029 2.03 2.03 0 0 0 2.027-2.029 2.03 2.03 0 0 0-2.027-2.027 2.03 2.03 0 0 0-2.027 2.027m2.03-1.527a1.524 1.524 0 1 1-.002 3.048 1.524 1.524 0 0 1 .002-3.048"/>' +
+      '</svg>' +
+      '<span></span>';
+    ctaLink.querySelector("span").textContent = bannerCfg.cta_label;
+
+    var closeBtn = document.createElement("button");
+    closeBtn.type = "button";
+    closeBtn.className = "lgs-banner-close";
+    closeBtn.setAttribute("aria-label", copy.bannerDismissAria);
+    closeBtn.innerHTML = "&times;";
+
+    inner.appendChild(badge);
+    inner.appendChild(textSpan);
+    inner.appendChild(ctaLink);
+    banner.appendChild(inner);
+    banner.appendChild(closeBtn);
+    collapse.appendChild(banner);
+    shell.appendChild(collapse);
+
+    applyTopBannerCustomColors(banner, bannerCfg);
+    document.body.insertBefore(shell, document.body.firstChild);
+
+    syncTopBannerHeight();
+
+    if (typeof ResizeObserver !== "undefined") {
+      var ro = new ResizeObserver(syncTopBannerHeight);
+      ro.observe(banner);
+      bannerCleanupFns.push(function () {
+        ro.disconnect();
+      });
+    }
+
+    var onResize = function () {
+      syncTopBannerHeight();
+    };
+    window.addEventListener("resize", onResize);
+    bannerCleanupFns.push(function () {
+      window.removeEventListener("resize", onResize);
+    });
+
+    if (typeof MutationObserver !== "undefined") {
+      var themeObserver = new MutationObserver(function () {
+        applyTopBannerCustomColors(banner, bannerCfg);
+      });
+      themeObserver.observe(document.documentElement, {
+        attributes: true,
+        attributeFilter: ["data-bs-theme", "data-mode"]
+      });
+      bannerCleanupFns.push(function () {
+        themeObserver.disconnect();
+      });
+    }
+
+    if (window.matchMedia) {
+      var darkMq = window.matchMedia("(prefers-color-scheme: dark)");
+      var onThemeMqChange = function () {
+        applyTopBannerCustomColors(banner, bannerCfg);
+      };
+      if (darkMq.addEventListener) {
+        darkMq.addEventListener("change", onThemeMqChange);
+        bannerCleanupFns.push(function () {
+          darkMq.removeEventListener("change", onThemeMqChange);
+        });
+      } else if (darkMq.addListener) {
+        darkMq.addListener(onThemeMqChange);
+        bannerCleanupFns.push(function () {
+          darkMq.removeListener(onThemeMqChange);
+        });
+      }
+    }
+
+    var isDismissing = false;
+    closeBtn.addEventListener("click", function () {
+      if (isDismissing) return;
+      isDismissing = true;
+      setRootBannerHeight(0);
+      runBannerCleanup();
+
+      try {
+        window.sessionStorage.setItem(bannerCfg.storage_key, "1");
+      } catch (_) {}
+
+      var prefersReducedMotion = false;
+      try {
+        prefersReducedMotion = Boolean(
+          window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches
+        );
+      } catch (_) {}
+
+      if (prefersReducedMotion) {
+        if (shell.parentNode) shell.parentNode.removeChild(shell);
+        return;
+      }
+
+      shell.classList.add("is-dismissing");
+      window.setTimeout(function () {
+        if (shell.parentNode) shell.parentNode.removeChild(shell);
+      }, 280);
+    });
+  }
+
   function initGlobalDropdownDismiss() {
     document.addEventListener("click", function () {
       closeAllDropdowns();
@@ -1079,6 +1431,7 @@
   function init() {
     document.documentElement.setAttribute("lang", activeLang);
     initGlobalDropdownDismiss();
+    injectTopBanner();
     injectTopbarSwitcher();
     injectSidebarBlock();
     injectPostMarketingAndLanguageBars();

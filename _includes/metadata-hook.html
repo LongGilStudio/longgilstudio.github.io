@@ -198,6 +198,7 @@
       url: {{ page.url | relative_url | jsonify }}
     },
     gilongworld: {{ site.gilongworld | jsonify }},
+    topBanner: {{ site.top_banner | jsonify }},
     posts: [
       {% for post in site.posts %}
       {
@@ -215,6 +216,18 @@
       {% endfor %}
     ]
   };
+  (function () {
+    var tb = window.__LGS_I18N__ && window.__LGS_I18N__.topBanner;
+    if (tb && tb.enabled === false) return;
+    var key = (tb && tb.storage_key) || "devlog_top_banner_dismissed_v1";
+    var dismissed = false;
+    try {
+      dismissed = window.sessionStorage.getItem(key) === "1";
+    } catch (_) {}
+    if (!dismissed) {
+      document.documentElement.style.setProperty("--lgs-banner-height", "39px");
+    }
+  })();
 </script>
 
 <link rel="stylesheet" href="{{ '/assets/css/bilingual-gilongworld.css' | relative_url }}">

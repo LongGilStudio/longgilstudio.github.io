@@ -162,6 +162,34 @@ gilongworld:
   youtube_url: "https://www.youtube.com/@LongGilStudio"
   website_url: "https://longgilstudio.com"
 
+top_banner:
+  enabled: true
+  storage_key: "devlog_top_banner_dismissed_v1"
+  badge_text: "★ STEAM"
+  cta_label: "Wishlist GilongWorld on Steam →"
+  cta_base_url: "https://store.steampowered.com/app/4615990/GilongWorld/"
+  utm:
+    source: "devlog"
+    medium: "top_banner"
+    campaign: "steam_wishlist"
+  # Available presets:
+  #   - "devlog" (default): Adapts to Chirpy Light & Dark modes.
+  #   - "navy": Matches longgilstudio.com (deep navy + cyan).
+  #   - "gilong": Matches gilongworld.com (parchment light / obsidian-teal dark).
+  #   - "steam": Steam dark slate (#171a21 -> #1b2838) + #66c0f4 accent.
+  #   - "gold": Obsidian + metallic gold luxury style.
+  #   - "custom": Uses custom_colors overrides (falls back to "devlog" for omitted tokens).
+  theme_preset: "devlog"
+  # Optional token overrides applied on top of any preset.
+  # Supported tokens: bg, border, shadow, text,
+  #   badge_color, badge_bg, badge_border,
+  #   cta_bg, cta_bg_hover, cta_border, cta_border_hover, cta_text, cta_shadow, cta_shadow_hover,
+  #   close_color, close_hover_color, close_hover_bg, close_hover_border
+  # Set tokens directly under custom_colors (shared), and/or separately under light / dark.
+  custom_colors:
+    light: {}
+    dark: {}
+
 # The base URL of your site
 baseurl: ""
 

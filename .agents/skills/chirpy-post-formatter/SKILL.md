@@ -20,7 +20,7 @@ Cú pháp chi tiết & bảng quy chuẩn 15 ngôn ngữ: [references/chirpy-syn
 | Xuất bản đa ngôn ngữ (15 ngôn ngữ) | **Luôn tạo đủ 15 bài** liên kết qua cùng `translation_id` (kebab-case tiếng Anh): `vi`, `en`, `fr`, `it`, `de`, `es`, `pl`, `pt-BR`, `pt-PT`, `ko`, `ru`, `ja`, `tr`, `zh-CN`, `zh-TW` |
 | Nguồn gốc chuẩn (Single Source of Truth) | Mọi bản dịch đều dịch trực tiếp từ **bài Tiếng Việt (`lang: vi`)**, bám sát 100% nội dung và cấu trúc |
 | Slug & Tên file | Bài Việt: `YYYY-MM-DD-<slug-tieng-viet>.md`; Bài Anh: `YYYY-MM-DD-<english-seo-slug>.md`; 13 ngôn ngữ còn lại: `YYYY-MM-DD-<english-seo-slug>-<lang_lower>.md` (VD: `-pt-br.md`, `-zh-cn.md`) |
-| Ảnh base64 / placeholder | Tách thành file trong `assets/img/posts/<YYYY-MM-DD>/`, tên kebab-case theo nội dung ảnh; tất cả 15 phiên bản **dùng chung file ảnh** |
+| Ảnh base64 / placeholder | Tách thành file trong `assets/img/posts/<YYYY-MM-DD>/`, tên kebab-case theo nội dung ảnh; ảnh không có chữ Tiếng Việt dùng chung 1 file cho cả 15 bản; nếu ảnh có chữ Tiếng Việt, dựng lại bản Tiếng Anh sắc nét (`-en.png`) cho 14 bản ngoại ngữ (và nếu ảnh Tiếng Việt gốc bị mờ/chất lượng kém thì dùng chung luôn bản `-en.png` cho cả bản `vi`) |
 | Cú pháp ảnh | Dịch đầy đủ alt text và caption `_<Nhãn Hình N>: ..._` sang từng ngôn ngữ (xem bảng trong `chirpy-syntax.md`) |
 | Trích dẫn | Footnote kramdown `[^n]`, giữ nguyên số gốc và URL nguồn ở cả 15 bản |
 | Danh sách nguồn | Có trích → `[^n]: Tiêu đề - [url](url)`; không trích → danh sách thường dưới mục `### Tài liệu đọc thêm` / `### Further Reading` (dịch tiêu đề mục theo bảng 15 ngôn ngữ) |
@@ -93,11 +93,16 @@ Quy tắc:
 ### Bước 5 — Hình ảnh
 
 1. Tách ảnh bằng script `extract_images.py` vào `assets/img/posts/<YYYY-MM-DD>`.
-2. **Mở từng ảnh bằng `read_file` để xem nội dung trước khi đặt tên, viết alt và caption.**
+2. **Mở từng ảnh bằng `read_file` để xem nội dung, kiểm tra có chữ Tiếng Việt hay không và đánh giá độ nét/chất lượng ảnh** trước khi đặt tên, viết alt và caption.
 3. Đổi tên file theo nội dung (kebab-case, không dấu).
-4. Mọi bản dịch dùng chung đúng đường dẫn `/assets/img/posts/<YYYY-MM-DD>/<name>.png` và dịch đầy đủ `alt` + dòng caption `_<Nhãn N>: ..._` ngay bên dưới.
-5. Xóa toàn bộ `[imageN]: <data:image/...>` và thay công thức toán dạng ảnh bằng LaTeX `$...$` + `math: true`.
-6. Chạy kiểm tra bản gốc Tiếng Việt trước khi dịch:
+4. Xử lý ảnh theo ngôn ngữ và chất lượng:
+   - **Ảnh không có chữ Tiếng Việt:** dùng chung 1 file `/assets/img/posts/<YYYY-MM-DD>/<name>.png` cho cả 15 phiên bản ngôn ngữ.
+   - **Ảnh có chữ Tiếng Việt:** dựng lại phiên bản Tiếng Anh sắc nét (`<name>-en.png`). Đối với bảng, biểu đồ, infographic hoặc sơ đồ kiến trúc, dựng bằng HTML+CSS+SVG tự chứa rồi render bằng Chrome/Edge headless ở DPI cao (`--force-device-scale-factor=1.5` hoặc `2`) kết hợp Pillow auto-crop, sau đó **mở lại từng ảnh `-en.png` bằng `read_file` để kiểm tra trực quan** (đảm bảo sắc nét, không cắt chữ, không sót Tiếng Việt).
+     - Nếu ảnh Tiếng Việt gốc **sắc nét, đạt chất lượng**: giữ `<name>-vi.png` cho bản `lang: vi` và dùng `<name>-en.png` cho 14 bản ngôn ngữ còn lại (`check_post.py` tự chuẩn hóa hậu tố `-vi`/`-en` khi đối chiếu 1-1).
+     - Nếu ảnh Tiếng Việt gốc **bị mờ hoặc chất lượng kém**: dùng chung luôn `<name>-en.png` sắc nét cho **cả 15 phiên bản (bao gồm `lang: vi`)** và xóa file `-vi.png` bị mờ.
+5. Ở tất cả 15 bản, dịch đầy đủ `alt` và dòng caption `_<Nhãn N>: ..._` ngay bên dưới ảnh theo bảng trong `chirpy-syntax.md`.
+6. Xóa toàn bộ `[imageN]: <data:image/...>` và thay công thức toán dạng ảnh bằng LaTeX `$...$` + `math: true`.
+7. Chạy kiểm tra bản gốc Tiếng Việt trước khi dịch:
    ```bash
    python .agents/skills/chirpy-post-formatter/scripts/check_post.py _posts/<file-vi>.md
    ```

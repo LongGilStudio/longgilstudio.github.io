@@ -53,10 +53,12 @@ image:                # ảnh preview / og:image, tỉ lệ 1.91:1 (1200x630)
 ![Alt text tiếng Việt](/assets/img/posts/2026-10-22/name.png){: .shadow .rounded-10 }
 _Hình 1: Caption tiếng Việt nằm ngay dòng tiếp theo, in nghiêng_
 
-<!-- Bài Tiếng Anh (dùng chung file ảnh) -->
+<!-- Bài Tiếng Anh (dùng chung file ảnh, hoặc dùng -en.png nếu ảnh gốc có chữ Tiếng Việt) -->
 ![English alt text](/assets/img/posts/2026-10-22/name.png){: .shadow .rounded-10 }
 _Figure 1: English caption on the very next line in italics_
 ```
+
+> **Quy tắc ảnh có chữ Tiếng Việt:** Nếu ảnh gốc chứa chữ Tiếng Việt, dựng lại bản Tiếng Anh (`name-en.png`) cho 14 ngôn ngữ khác và giữ `name-vi.png` cho bản `vi`; nếu ảnh Tiếng Việt gốc bị mờ/chất lượng kém, dùng chung luôn `name-en.png` cho cả bản `vi` và xóa bản `-vi.png` mờ (`check_post.py` hỗ trợ đối chiếu 1-1 qua hậu tố `-vi`/`-en`).
 
 Thuộc tính trong `{: ... }`:
 
