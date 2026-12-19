@@ -34,7 +34,7 @@
 
   var UI_COPY = {
     en: {
-      bannerText: "GilongWorld — Our homegrown Sci-Fi Action RPG is officially on Steam!",
+      bannerText: "GilongWorld — Our homegrown Sci-Fi Action RPG is coming to Steam. Wishlist it now!",
       bannerDismissAria: "Dismiss announcement",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Indie Action RPG with Alchemy, Creature Taming & Base Building — engineered in Unity 6.",
@@ -53,7 +53,7 @@
       newer: "Newer"
     },
     vi: {
-      bannerText: "GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam đã có mặt trên Steam!",
+      bannerText: "GilongWorld — Game Hành động Nhập vai Sci-Fi Việt Nam sắp ra mắt trên Steam. Wishlist ngay!",
       bannerDismissAria: "Đóng thông báo",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Game hành động nhập vai kết hợp luyện dược, thuần hóa sinh vật & xây căn cứ trên Unity 6.",
@@ -72,7 +72,7 @@
       newer: "Mới hơn"
     },
     fr: {
-      bannerText: "GilongWorld — Notre Action-RPG Sci-Fi indépendant est officiellement sur Steam !",
+      bannerText: "GilongWorld — Notre Action-RPG Sci-Fi indépendant arrive bientôt sur Steam. Ajoutez-le à votre liste de souhaits !",
       bannerDismissAria: "Fermer l'annonce",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indépendant mêlant alchimie, dressage de créatures et construction de base sous Unity 6.",
@@ -91,7 +91,7 @@
       newer: "Plus récent"
     },
     it: {
-      bannerText: "GilongWorld — Il nostro Action-RPG Sci-Fi indipendente è ufficialmente su Steam!",
+      bannerText: "GilongWorld — Il nostro Action-RPG Sci-Fi indipendente arriva presto su Steam. Aggiungilo alla lista dei desideri!",
       bannerDismissAria: "Chiudi annuncio",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie con alchimia, addestramento creature e costruzione basi — sviluppato in Unity 6.",
@@ -110,7 +110,7 @@
       newer: "Successivo"
     },
     de: {
-      bannerText: "GilongWorld — Unser Sci-Fi-Action-RPG aus Vietnam ist offiziell auf Steam!",
+      bannerText: "GilongWorld — Unser Sci-Fi-Action-RPG aus Vietnam erscheint bald auf Steam. Jetzt auf die Wunschliste setzen!",
       bannerDismissAria: "Hinweis schließen",
       badge: "Sci-Fi-ARPG",
       sidebarDesc: "Indie-Action-RPG mit Alchemie, Kreaturenzähmung & Basisbau — entwickelt mit Unity 6.",
@@ -129,7 +129,7 @@
       newer: "Neuer"
     },
     es: {
-      bannerText: "¡GilongWorld — Nuestro Action-RPG de ciencia ficción ya está oficialmente en Steam!",
+      bannerText: "GilongWorld — Nuestro Action-RPG de ciencia ficción llega pronto a Steam. ¡Añádelo a tu lista de deseados!",
       bannerDismissAria: "Cerrar anuncio",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie con alquimia, doma de criaturas y construcción de bases — desarrollado en Unity 6.",
@@ -148,7 +148,7 @@
       newer: "Siguiente"
     },
     pl: {
-      bannerText: "GilongWorld — Nasze autorskie Sci-Fi Action RPG jest już oficjalnie na Steam!",
+      bannerText: "GilongWorld — Nasze autorskie Sci-Fi Action RPG już wkrótce na Steam. Dodaj do listy życzeń!",
       bannerDismissAria: "Zamknij powiadomienie",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Niezależne Action-RPG z alchemią, oswajaniem stworzeń i budową bazy — tworzone w Unity 6.",
@@ -167,7 +167,7 @@
       newer: "Nowszy"
     },
     "pt-BR": {
-      bannerText: "GilongWorld — Nosso Action-RPG Sci-Fi indie já está oficialmente no Steam!",
+      bannerText: "GilongWorld — Nosso Action-RPG Sci-Fi indie chega em breve ao Steam. Adicione à sua lista de desejos!",
       bannerDismissAria: "Fechar aviso",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie com alquimia, doma de criaturas e construção de base — desenvolvido em Unity 6.",
@@ -186,7 +186,7 @@
       newer: "Mais recente"
     },
     "pt-PT": {
-      bannerText: "GilongWorld — O nosso Action-RPG Sci-Fi independente já está oficialmente no Steam!",
+      bannerText: "GilongWorld — O nosso Action-RPG Sci-Fi independente chega em breve ao Steam. Adicione à sua lista de desejos!",
       bannerDismissAria: "Fechar anúncio",
       badge: "ARPG Sci-Fi",
       sidebarDesc: "Action-RPG indie com alquimia, domesticação de criaturas e construção de base — desenvolvido em Unity 6.",
@@ -205,7 +205,7 @@
       newer: "Mais recente"
     },
     ko: {
-      bannerText: "GilongWorld — 우리의 SF 액션 RPG가 Steam에 공식 등록되었습니다!",
+      bannerText: "GilongWorld — 우리의 SF 액션 RPG가 곧 Steam에 출시됩니다. 지금 찜하기 목록에 추가하세요!",
       bannerDismissAria: "공지 닫기",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "연금술, 크리처 길들이기 & 기지 건설을 결합한 인디 액션 RPG — Unity 6 기반 개발.",
@@ -224,7 +224,7 @@
       newer: "다음 글"
     },
     ru: {
-      bannerText: "GilongWorld — Наша авторская научно-фантастическая Action-RPG уже официально в Steam!",
+      bannerText: "GilongWorld — Наша авторская научно-фантастическая Action-RPG скоро выйдет в Steam. Добавьте в список желаемого!",
       bannerDismissAria: "Закрыть объявление",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Инди Action-RPG с алхимией, приручением существ и строительством базы на движке Unity 6.",
@@ -243,7 +243,7 @@
       newer: "Новее"
     },
     ja: {
-      bannerText: "GilongWorld — ベトナム発のSci-FiアクションRPGがSteamに正式登場！",
+      bannerText: "GilongWorld — ベトナム発のSci-FiアクションRPGがSteamに近日登場。今すぐウィッシュリストに追加！",
       bannerDismissAria: "お知らせを閉じる",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "錬金術・クリーチャー調教・拠点建設を融合したインディーアクションRPG — Unity 6で開発。",
@@ -262,7 +262,7 @@
       newer: "新しい記事"
     },
     tr: {
-      bannerText: "GilongWorld — Bağımsız Bilim Kurgu Aksiyon RPG oyunumuz resmen Steam’de!",
+      bannerText: "GilongWorld — Bağımsız Bilim Kurgu Aksiyon RPG oyunumuz yakında Steam’de. Hemen istek listene ekle!",
       bannerDismissAria: "Duyuruyu kapat",
       badge: "Sci-Fi ARPG",
       sidebarDesc: "Simya, yaratık evcilleştirme ve üs kurma içeren bağımsız Aksiyon RPG — Unity 6 ile geliştirildi.",
@@ -281,7 +281,7 @@
       newer: "Sonraki"
     },
     "zh-CN": {
-      bannerText: "GilongWorld — 我们自主开发的科幻动作 RPG 已正式登陆 Steam！",
+      bannerText: "GilongWorld — 我们自主开发的科幻动作 RPG 即将登陆 Steam，立即加入愿望单！",
       bannerDismissAria: "关闭公告",
       badge: "科幻 ARPG",
       sidebarDesc: "融合炼金术、异兽驯服与基地建设的独立动作 RPG —— 基于 Unity 6 引擎打造。",
@@ -300,7 +300,7 @@
       newer: "下一篇"
     },
     "zh-TW": {
-      bannerText: "GilongWorld — 我們自主開發的科幻動作 RPG 已正式登陸 Steam！",
+      bannerText: "GilongWorld — 我們自主開發的科幻動作 RPG 即將登陸 Steam，立即加入願望清單！",
       bannerDismissAria: "關閉公告",
       badge: "科幻 ARPG",
       sidebarDesc: "融合煉金術、異獸馴服與基地建設的獨立動作 RPG —— 基於 Unity 6 引擎打造。",
