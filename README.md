@@ -39,4 +39,5 @@ python .agents/skills/chirpy-post-formatter/scripts/check_post.py _posts/<filena
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+- **Posts, images, logos and other content:** © Long Gil Studio. All rights reserved.
+- **Chirpy starter template files:** MIT License, © 2021 Cotes Chung — see [LICENSE](LICENSE). This license does not cover the content above.

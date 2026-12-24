@@ -1,0 +1,8 @@
+# Overrides the theme's default CC BY 4.0 notice. Other keys come from the theme.
+copyright:
+  license:
+    template: "© :LICENSE_NAME. All rights reserved."
+    name: Long Gil Studio
+    link: https://longgilstudio.com
+  brief: "All rights reserved."
+  verbose: "Except where otherwise noted, the posts and images on this site are © Long Gil Studio. All rights reserved."
