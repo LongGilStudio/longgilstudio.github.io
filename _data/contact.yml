@@ -1,10 +1,31 @@
 #  The contact options.
 
+- type: website
+  icon: "fas fa-globe"
+  url: "https://longgilstudio.com"
+
+- type: gilongworld
+  icon: "fas fa-gamepad"
+  url: "https://gilongworld.com"
+
+- type: steam
+  icon: "fab fa-steam"
+  url: "https://store.steampowered.com/developer/longgilstudio"
+
+- type: youtube
+  icon: "fab fa-youtube"
+  url: "https://www.youtube.com/@LongGilStudio"
+
+- type: discord
+  icon: "fab fa-discord"
+  url: "https://discord.gg/DbzpYe5T2P"
+
 - type: github
   icon: "fab fa-github"
 
-- type: twitter
+- type: x
   icon: "fa-brands fa-x-twitter"
+  url: "https://x.com/LongGilStudio"
 
 - type: email
   icon: "fas fa-envelope"

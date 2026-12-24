@@ -5,6 +5,9 @@
 {% endcomment %}
 
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0b1214">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#f4f8f7">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Exo+2:wght@500;600;700&amp;display=swap">
 <link rel="help" type="text/plain" href="{{ '/llms.txt' | absolute_url }}" title="LLMs.txt Knowledge Index">
 
 {% assign all_langs = site.languages %}
@@ -31,7 +34,6 @@
       {% assign og_locale = kv[1] %}
     {% endif %}
   {% endfor %}
-  <meta property="og:locale" content="{{ og_locale }}">
 
   {% for t in translations %}
     {% if t.url != page.url %}
@@ -74,7 +76,7 @@
     "author": {
       "@type": "Person",
       "name": {{ site.social.name | jsonify }},
-      "url": {{ site.gilongworld.website_url | jsonify }}
+      "url": "{{ site.gilongworld.website_url }}/cv.html"
     },
     "publisher": {
       "@type": "Organization",
@@ -108,7 +110,8 @@
     "about": {
       "@type": "VideoGame",
       "name": "GilongWorld",
-      "url": {{ site.gilongworld.steam_url | jsonify }},
+      "url": {{ site.gilongworld.game_website_url | default: "https://gilongworld.com" | jsonify }},
+      "sameAs": [{{ site.gilongworld.steam_url | jsonify }}],
       "gamePlatform": "PC (Steam)",
       "applicationCategory": "Game"
     },
@@ -127,7 +130,6 @@
     {% endif %}
   {% endfor %}
   <link rel="alternate" hreflang="x-default" href="{{ page.url | absolute_url }}">
-  <meta property="og:locale" content="en_US">
   {% for pair in locale_pairs %}
     {% assign kv = pair | split: ":" %}
     {% if kv[0] != 'en' %}
@@ -146,11 +148,15 @@
         "url": {{ site.gilongworld.website_url | jsonify }},
         "logo": {{ site.social_preview_image | absolute_url | jsonify }},
         "sameAs": [
+          {{ site.gilongworld.game_website_url | default: "https://gilongworld.com" | jsonify }},
           {{ site.gilongworld.steam_url | jsonify }},
+          "https://store.steampowered.com/developer/longgilstudio",
           {{ site.gilongworld.youtube_url | jsonify }},
           {{ site.gilongworld.discord_url | jsonify }},
           "https://github.com/longgilstudio",
-          "https://twitter.com/longgilstudio"
+          "https://x.com/LongGilStudio",
+          "https://www.facebook.com/LongGilStudio",
+          "https://www.linkedin.com/company/longgilstudio"
         ]
       },
       {
@@ -177,7 +183,8 @@
         "genre": ["Action RPG", "Sci-Fi", "Survival", "Open World"],
         "gamePlatform": "PC",
         "operatingSystem": "Windows 10, Windows 11",
-        "url": {{ site.gilongworld.steam_url | jsonify }},
+        "url": {{ site.gilongworld.game_website_url | default: "https://gilongworld.com" | jsonify }},
+        "sameAs": [{{ site.gilongworld.steam_url | jsonify }}],
         "image": {{ site.gilongworld.capsule_image | absolute_url | jsonify }},
         "author": { "@id": "{{ site.gilongworld.website_url }}/#organization" },
         "publisher": { "@id": "{{ site.gilongworld.website_url }}/#organization" }

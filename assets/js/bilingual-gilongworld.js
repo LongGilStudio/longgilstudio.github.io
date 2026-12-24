@@ -1063,6 +1063,9 @@
               '<a class="lgs-steam-btn-secondary" href="' + (gw.youtube_url || "https://www.youtube.com/@LongGilStudio") + '" target="_blank" rel="noopener noreferrer">' +
                 "📺 YouTube" +
               "</a>" +
+              '<a class="lgs-steam-btn-secondary" href="' + (gw.game_website_url || "https://gilongworld.com") + '" target="_blank" rel="noopener noreferrer">' +
+                "🎮 GilongWorld.com" +
+              "</a>" +
               '<a class="lgs-steam-btn-secondary" href="' + (gw.website_url || "https://longgilstudio.com") + '" target="_blank" rel="noopener noreferrer">' +
                 "🌐 Studio" +
               "</a>" +

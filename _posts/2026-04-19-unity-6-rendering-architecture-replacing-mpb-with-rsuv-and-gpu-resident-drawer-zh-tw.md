@@ -13,24 +13,24 @@ math: true
 
 轉向 Unity 6 標誌著算繪管線（render pipelines）在處理大量實例化幾何體（instanced geometry）方式上的一場根本性架構變革。在遊戲開發史上，當眾多物件共用同一份材質卻需要各自的屬性變體（例如色彩調整——color tints）時，最佳化方案通常仰賴 `MaterialPropertyBlock`（MPB）應用程式介面（API）搭配標準 GPU Instancing 系統。然而，對 Unity 6 中 Universal Render Pipeline（URP）與 High Definition Render Pipeline（HDRP）的深入分析顯示，這種舊有（legacy）作法已不再是最佳途徑，且在諸多情境下會導致嚴重的效能衰退。
 
-檢視使用者為「Long Gil Studio DevLog」所提供的文件草稿後，可發現其中混雜了在舊版中成立的傳統最佳化理論，以及對 Unity 6 現代算繪特性的嚴重誤解。具體而言，草稿建議使用 `MaterialPropertyBlock` 的作法，直接與 Unity 6 全新的 **GPU Resident Drawer（GRD）** 技術及其底層的 **BatchRendererGroup（BRG）** API 相衝突。[^1] 為了達到極致的算繪吞吐量，開發者必須採用 **Renderer Shader User Value（RSUV）**，或是徹底轉換至 **Data-Oriented Technology Stack（DOTS）**。[^3]
+傳統的最佳化經驗在舊版引擎中依然成立，但在 Unity 6 中建議使用 `MaterialPropertyBlock`（MPB）會直接與全新的 **GPU Resident Drawer（GRD）** 以及底層 **BatchRendererGroup（BRG）** API 衝突。[^1] 若要獲得最高算繪效能，開發者需要採用 **Renderer Shader User Value（RSUV）** 或轉向 **Data-Oriented Technology Stack（DOTS）**。[^3]
 
-本研究報告針對算繪瓶頸、Scriptable Render Pipeline（SRP）Batcher 的運作機制、材質複製造成的系統性後果，以及在 Unity 6 中實現 AAA 級算繪效能所需的現代範式進行了徹底的技術分析。此外，報告亦提供了一篇經過修訂並專業統整的技術文章，供 Long Gil Studio DevLog 發表之用。
+Long Gil Studio 的這篇技術文章深入剖析了算繪瓶頸、Scriptable Render Pipeline（SRP）Batcher 的運作機制、材質複製帶來的系統性後果，以及在 Unity 6 中實現 AAA 級算繪效能所需的現代架構模式。
 
-## **第一部分：Long Gil Studio 原始草稿的技術評估**
+## **第一部分：傳統最佳化方式與 Unity 6 架構對比**
 
-最初的草稿文件提出了一個非常具體的算繪問題：最佳化一個包含無數相同物件的場景，這些物件共用單一材質，但需要各自獨立的顏色修改。草稿準確地指出了錯誤的設計模式（anti-patterns），卻指定了一項在 Unity 6 架構脈絡下會使效能惡化的解決方案。
+遊戲算繪中的典型挑戰是最佳化包含大量相同物件的場景：這些物件共用單一材質，但需要各自獨立的顏色變化。下文將區分在 Unity 6 中依然成立的原則與已經過時的範式。
 
-### **原始草稿的正確要點**
+### **依然成立的核心原則**
 
-1. **材質複製（Material Duplication）的懲罰：** 草稿正確指出，為每個物件建立獨立的材質實例（例如透過 `GetComponent<Renderer>().material.color`）會造成記憶體膨脹（memory bloat）並徹底摧毀繪製呼叫批次處理（draw call batching）。[^5] 存取 `.material` 屬性會迫使 Unity 引擎在背景靜默複製（clone）該材質，進而永久剝奪 SRP Batcher 或 GPU Instancing 系統將這些物件群組至單一 SetPass 呼叫中的能力。[^5]
-2. **MaterialPropertyBlock（MPB）的運作機制：** 草稿正確辨識出 MPB 扮演資料覆寫緩衝區（data override buffer）的角色，讓算繪器能在不建立新材質複本的情況下，將逐實例（per-instance）屬性傳遞至 GPU。[^7]
-3. **字串（String）屬性與整數識別碼（Integer IDs）：** 草稿恰當地強調了使用字串查詢著色器屬性所產生的中央處理器（CPU）延遲，並主張透過 `Shader.PropertyToID()` 指令預先建立整數識別碼以最佳化迴圈。[^7]
+1. **材質複製（Material Duplication）的懲罰：** 為每個物件建立獨立的材質實例（例如透過 `GetComponent<Renderer>().material.color`）會造成記憶體膨脹（memory bloat）並徹底摧毀繪製呼叫批次處理（draw call batching）。[^5] 存取 `.material` 屬性會迫使 Unity 引擎在背景靜默複製（clone）該材質，進而永久剝奪 SRP Batcher 或 GPU Instancing 系統將這些物件群組至單一 SetPass 呼叫中的能力。[^5]
+2. **MaterialPropertyBlock（MPB）的運作機制：** MPB 扮演資料覆寫緩衝區（data override buffer）的角色，讓算繪器能在不建立新材質複本的情況下，將逐實例（per-instance）屬性傳遞至 GPU。[^7]
+3. **字串（String）屬性與整數識別碼（Integer IDs）：** 需要特別注意的是使用字串查詢著色器屬性所產生的中央處理器（CPU）延遲，並主張透過 `Shader.PropertyToID()` 指令預先建立整數識別碼以最佳化迴圈。[^7]
 
 ### **嚴重偏差與過時範式**
 
-1. **將 MPB 視為 Unity 6 中的「AAA 標準」：** 原始草稿最重大的缺陷在於宣稱 MPB 代表 Unity 6 的最佳「AAA」解決方案。儘管 MPB 在 Built-In Render Pipeline（舊有架構）中是標準作法，但在現代 SRP 架構中它卻是個具有破壞性的反模式。[^8] 將 MPB 套用至 GameObject 會立即將該物件移出 SRP Batcher 管線。[^10]
-2. **仰賴舊式 GPU Instancing：** 草稿承認 MPB 會破壞 SRP Batcher，並建議退而採用傳統 GPU Instancing 作為備案。雖然透過手動破壞 SRP 相容性並啟用 Instancing 在技術上可行，但這會迫使引擎繞過高度最佳化的 SRP 架構。[^12]
+1. **將 MPB 視為 Unity 6 中的「AAA 標準」：** 一個常見的誤區是宣稱 MPB 代表 Unity 6 的最佳「AAA」解決方案。儘管 MPB 在 Built-In Render Pipeline（舊有架構）中是標準作法，但在現代 SRP 架構中它卻是個具有破壞性的反模式。[^8] 將 MPB 套用至 GameObject 會立即將該物件移出 SRP Batcher 管線。[^10]
+2. **仰賴舊式 GPU Instancing：** 不少舊指南在明知 MPB 會破壞 SRP Batcher 的情況下仍建議退而採用傳統 GPU Instancing 作為備案。雖然透過手動破壞 SRP 相容性並啟用 Instancing 在技術上可行，但這會迫使引擎繞過高度最佳化的 SRP 架構。[^12]
 3. **忽略 GPU Resident Drawer（GRD）：** Unity 6 推出了 GPU Resident Drawer，這套系統將繪製呼叫（draw call）的產生作業卸載至計算著色器（compute shaders），可將 CPU 算繪成本降低高達 50%。[^14] 只要物件存在 `MaterialPropertyBlock`，即嚴格禁止該 GameObject 參與 GRD。[^1] 在 Unity 6 中推薦使用 MPB，本質上阻礙了專案運用引擎最強大的全新最佳化功能。
 4. **遺漏 Renderer Shader User Value（RSUV）：** 於 Unity 6.3 LTS 推出的 RSUV，是在處理簡易逐物件變體時直接取代 MPB 的架構方案。[^15] RSUV 允許針對每個算繪器將一個 24 位元整數傳遞至著色器，同時不會破壞 SRP Batcher 或 GPU Resident Drawer。[^3]
 
@@ -86,7 +86,7 @@ SRP 架構強制著色器將其變數拆分為兩個獨立的緩衝區區塊[^11
 
 誤用 MPB 最少被提及的後果之一，便是徹底清除光照貼圖（Lightmap）資料。當你建立一個 `new MaterialPropertyBlock()` 並透過 `Renderer.SetPropertyBlock()` 指派時，傳入的屬性區塊將會完全覆寫算繪器的區域狀態。[^24]
 
-如果你的物件正使用預先烘焙（baked）的全域照明（GI）系統，關於 Lightmap UV 座標與光照探針（Light Probe）係數的資訊會隱含儲存於算繪器自身的屬性區塊之中。[^24] 如果你在設定顏色前未先呼叫 `Renderer.GetPropertyBlock(block)`，便會意外抹除物件的光照資訊。儘管 Long Gil Studio 的原始草稿妥善處理了 `GetPropertyBlock` 的部分，但在數千個物件上反覆呼叫此 API 本身仍會產生不容忽視的額外 CPU 延遲。
+如果你的物件正使用預先烘焙（baked）的全域照明（GI）系統，關於 Lightmap UV 座標與光照探針（Light Probe）係數的資訊會隱含儲存於算繪器自身的屬性區塊之中。[^24] 如果你在設定顏色前未先呼叫 `Renderer.GetPropertyBlock(block)`，便會意外抹除物件的光照資訊。即使妥善處理了 `GetPropertyBlock`，在數千個物件上反覆呼叫此 API 本身仍會產生不容忽視的額外 CPU 延遲。
 
 | 最佳化技術 | 是否造成記憶體洩漏 | 相容 SRP Batcher | 相容 GRD | 相容 DOTS | 使用建議 |
 | :----------------------------- | :------------ | :---------------------- | :-------------- | :--------------- | :-------------------- |
@@ -214,7 +214,7 @@ public partial struct MaterialMeshInfoSystem : ISystem
 
 ## **第八部分：替代方案分析（Alternative Solutions）**
 
-Long Gil Studio 的原始草稿簡略提及了其他替代最佳化技術。以下分析確認了它們的可行性，並將其置於 Unity 6 引擎物理限制的脈絡中加以評估。
+除了 RSUV 與 DOTS 之外，下文也將在 Unity 6 的架構限制下評估其他替代最佳化技術的可行性。
 
 1. **頂點色彩（Vertex Colors）：**
    * *機制：* 將顏色資料直接編碼至 3D 網格的頂點（vertices）中。著色器從網格讀取 `TEXCOORD` 或 `COLOR` 屬性。
@@ -229,9 +229,9 @@ Long Gil Studio 的原始草稿簡略提及了其他替代最佳化技術。以�
    * *效益：* 為群聚演算法（flocking）或程式化植被（procedural foliage）等系統提供龐大效能。[^38]
    * *在 Unity 6 中的弱點：* `BatchRendererGroup` API 與 GPU Resident Drawer 的問世已將這項效能「普及化」，在大多數常規開發情境中免除了撰寫複雜剔除（culling）與繪製提交程式碼的必要。[^19] 如今維護一套自訂的 `DrawMeshInstanced` 管線，比交由 GPU Resident Drawer 自動化處理耗費更多工程資源。
 
-## **第九部分：Long Gil Studio DevLog 建議內容架構**
+## **第九部分：快速實踐參考（VI & EN）**
 
-基於完整的技術評估流程，以下文字段落為經過全面修訂的建議 DevLog 文章，展現高水準的技術專業性。它捨棄了有缺陷的 MPB 作法，並引導讀者走向 Unity 6 真正的架構標準：RSUV 與 GPU Resident Drawer。
+以下內容將核心實踐指南濃縮為簡明的雙語速查參考，便於團隊在部署 RSUV 與 GPU Resident Drawer 時查閱。
 
 ---
 

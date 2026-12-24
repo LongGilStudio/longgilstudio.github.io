@@ -305,7 +305,7 @@ Para minimizar el tiempo de interrupción de la línea de producción, el equipo
 
 ## **Referencias**
 
-[^1]: Migración de plataforma de Unity 6.4 a 6.5 e impactos en la infraestructura (Long Gil Studio) - [https://devlog.longgilstudio.com/posts/nang-cap-len-unity-6-5/](https://devlog.longgilstudio.com/posts/nang-cap-len-unity-6-5/)
+[^1]: Migración de plataforma de Unity 6.4 a 6.5 e impactos en la infraestructura (Long Gil Studio) - [https://devlog.longgilstudio.com/posts/migrating-from-unity-6-4-to-6-5-instanceid-to-entityid-and-infrastructure-impacts-es/](https://devlog.longgilstudio.com/posts/migrating-from-unity-6-4-to-6-5-instanceid-to-entityid-and-infrastructure-impacts-es/)
 [^2]: Unity 6.6 is now available - Unity Editor Product Updates - [https://discussions.unity.com/t/unity-6-6-is-now-available/1735357](https://discussions.unity.com/t/unity-6-6-is-now-available/1735357)
 [^3]: Unity 6000.6.12f1 - [https://unity.com/releases/editor/whats-new/6000.6.12f1](https://unity.com/releases/editor/whats-new/6000.6.12f1)
 [^4]: Unity | endoflife.date - [https://endoflife.date/unity](https://endoflife.date/unity)

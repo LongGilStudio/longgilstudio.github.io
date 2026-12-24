@@ -1,0 +1,22 @@
+{
+  "name": "Long Gil Studio",
+  "short_name": "Long Gil Studio",
+  "description": "Official Devlog and Blog of Long Gil Studio. Sharing our journey building GilongWorld, Unity tutorials, and indie game dev experiences.",
+  "icons": [
+    {
+      "src": "/assets/img/favicons/web-app-manifest-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/assets/img/favicons/web-app-manifest-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "start_url": "/index.html",
+  "theme_color": "#0b1214",
+  "background_color": "#0b1214",
+  "display": "standalone"
+}

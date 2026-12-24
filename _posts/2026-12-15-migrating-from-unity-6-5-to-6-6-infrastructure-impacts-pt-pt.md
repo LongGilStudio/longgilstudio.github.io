@@ -305,7 +305,7 @@ Para minimizar o tempo de paragem na linha de produção, a equipa técnica deve
 
 ## **Referências**
 
-[^1]: Quy Trình Chuyển Đổi Nền Tảng Từ Unity 6.4 Lên 6.5 Và Các Tác Động Cơ Sở Hạ Tầng (Long Gil Studio) - [https://devlog.longgilstudio.com/posts/nang-cap-len-unity-6-5/](https://devlog.longgilstudio.com/posts/nang-cap-len-unity-6-5/)
+[^1]: Quy Trình Chuyển Đổi Nền Tảng Từ Unity 6.4 Lên 6.5 Và Các Tác Động Cơ Sở Hạ Tầng (Long Gil Studio) - [https://devlog.longgilstudio.com/posts/migrating-from-unity-6-4-to-6-5-instanceid-to-entityid-and-infrastructure-impacts-pt-pt/](https://devlog.longgilstudio.com/posts/migrating-from-unity-6-4-to-6-5-instanceid-to-entityid-and-infrastructure-impacts-pt-pt/)
 [^2]: Unity 6.6 is now available - Unity Editor Product Updates - [https://discussions.unity.com/t/unity-6-6-is-now-available/1735357](https://discussions.unity.com/t/unity-6-6-is-now-available/1735357)
 [^3]: Unity 6000.6.12f1 - [https://unity.com/releases/editor/whats-new/6000.6.12f1](https://unity.com/releases/editor/whats-new/6000.6.12f1)
 [^4]: Unity | endoflife.date - [https://endoflife.date/unity](https://endoflife.date/unity)

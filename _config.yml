@@ -34,17 +34,20 @@ twitter:
 social:
   # Change to your full name.
   # It will be displayed as the default author of the posts and the copyright owner in the Footer
-  name: Long Gil
+  name: Huỳnh Long Gil
   email: info@longgilstudio.com # change to your email address
   fediverse_handle: # fill in your fediverse handle. E.g. "@username@domain.com"
   links:
     # The first element serves as the copyright owner's link
-    - https://twitter.com/longgilstudio # change to your Twitter homepage
-    - https://github.com/longgilstudio # change to your GitHub homepage
-    # Uncomment below to add more social links
-    - https://www.facebook.com/longgilstudio
+    - https://longgilstudio.com
+    - https://gilongworld.com
+    - https://store.steampowered.com/developer/longgilstudio
+    - https://x.com/LongGilStudio
+    - https://github.com/longgilstudio
+    - https://www.facebook.com/LongGilStudio
     - https://www.linkedin.com/company/longgilstudio
     - https://discord.gg/DbzpYe5T2P
+    - https://www.youtube.com/@LongGilStudio
 
 # Site Verification Settings
 webmaster_verifications:
@@ -161,6 +164,7 @@ gilongworld:
   discord_url: "https://discord.gg/DbzpYe5T2P"
   youtube_url: "https://www.youtube.com/@LongGilStudio"
   website_url: "https://longgilstudio.com"
+  game_website_url: "https://gilongworld.com"
 
 top_banner:
   enabled: true

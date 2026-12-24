@@ -305,7 +305,7 @@ Unity 6.6 对 Android 平台实施了三项直接的破坏性变更。首先，*
 
 ## **参考文献**
 
-[^1]: Quy Trình Chuyển Đổi Nền Tảng Từ Unity 6.4 Lên 6.5 Và Các Tác Động Cơ Sở Hạ Tầng (Long Gil Studio) - [https://devlog.longgilstudio.com/posts/nang-cap-len-unity-6-5/](https://devlog.longgilstudio.com/posts/nang-cap-len-unity-6-5/)
+[^1]: Quy Trình Chuyển Đổi Nền Tảng Từ Unity 6.4 Lên 6.5 Và Các Tác Động Cơ Sở Hạ Tầng (Long Gil Studio) - [https://devlog.longgilstudio.com/posts/migrating-from-unity-6-4-to-6-5-instanceid-to-entityid-and-infrastructure-impacts-zh-cn/](https://devlog.longgilstudio.com/posts/migrating-from-unity-6-4-to-6-5-instanceid-to-entityid-and-infrastructure-impacts-zh-cn/)
 [^2]: Unity 6.6 is now available - Unity Editor Product Updates - [https://discussions.unity.com/t/unity-6-6-is-now-available/1735357](https://discussions.unity.com/t/unity-6-6-is-now-available/1735357)
 [^3]: Unity 6000.6.12f1 - [https://unity.com/releases/editor/whats-new/6000.6.12f1](https://unity.com/releases/editor/whats-new/6000.6.12f1)
 [^4]: Unity | endoflife.date - [https://endoflife.date/unity](https://endoflife.date/unity)

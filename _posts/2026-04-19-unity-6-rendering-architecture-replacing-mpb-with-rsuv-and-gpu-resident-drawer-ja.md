@@ -13,24 +13,24 @@ math: true
 
 Unity 6への移行は、レンダーパイプライン（render pipelines）が大量のインスタンス化ジオメトリ（instanced geometry）を処理する方法に根本的なアーキテクチャの変化をもたらします。ゲーム開発の歴史において、1つのマテリアルを共有しつつオブジェクトごとに個別のプロパティ変更（色のティント変更 - color tints など）を必要とする多数のオブジェクトを最適化する場合、従来は標準のGPU Instancingと組み合わせた `MaterialPropertyBlock` (MPB) APIに依存してきました。しかし、Unity 6におけるUniversal Render Pipeline (URP) とHigh Definition Render Pipeline (HDRP) を詳細に分析すると、このレガシー（legacy）なアプローチはもはや最適な手段ではなく、多くのケースで深刻なパフォーマンス低下を引き起こすことが明らかになります。
 
-「Long Gil Studio DevLog」向けにユーザーから提供されたドラフト文書を精査すると、旧バージョンでは正しかったレガシーな最適化理論と、Unity 6の最新レンダリング機能に対する重大な誤解が混在していることがわかります。具体的には、ドラフトが `MaterialPropertyBlock` の使用を推奨している点は、Unity 6の新しい **GPU Resident Drawer (GRD)** 技術およびその基盤となる低レベル **BatchRendererGroup (BRG)** APIと真っ向から矛盾しています。[^1] 最大のレンダリングスループットを達成するには、開発者は **Renderer Shader User Value (RSUV)** を採用するか、**Data-Oriented Technology Stack (DOTS)** へ完全に移行する必要があります。[^3]
+旧バージョンで有効だった従来の最適化手法であっても、`MaterialPropertyBlock`（MPB）の使用はUnity 6の**GPU Resident Drawer（GRD）**および基盤となる**BatchRendererGroup（BRG）** APIと直接競合します。[^1] 最大限のレンダリング性能を引き出すには、**Renderer Shader User Value（RSUV）**の採用または**Data-Oriented Technology Stack（DOTS）**への移行が必要です。[^3]
 
-本調査レポートでは、レンダリングのボトルネック、Scriptable Render Pipeline (SRP) Batcherの動作メカニズム、マテリアル複製のシステム的帰結、およびUnity 6でAAAグレードのレンダリングパフォーマンスを実現するために不可欠な最新パターンについて徹底的な技術分析を提供します。さらに、Long Gil Studio DevLogへの公開に向けて修正・専門的に再構成した技術記事もあわせて提供します。
+本技術記事では、Long Gil Studioがレンダリングのボトルネック、Scriptable Render Pipeline（SRP）Batcherの仕組み、マテリアル複製の悪影響、およびUnity 6でAAAクラスのパフォーマンスを達成する最新設計パターンを詳しく解説します。
 
-## **第1部：Long Gil Studioオリジナルドラフトの技術レビュー**
+## **第1部：従来手法とUnity 6アーキテクチャの比較**
 
-最初のドラフトは、非常に具体的なレンダリングの課題を提示しています。すなわち、単一のマテリアルを共有しながら個別の色変更を必要とする無数の同一オブジェクトを含むSceneを最適化することです。ドラフトは誤った設計パターン（anti-patterns）を正確に特定しているものの、Unity 6のアーキテクチャにおいてはパフォーマンスを低下させる解決策を指定してしまっています。
+単一のマテリアルを共有しながら個別の色変更を必要とする無数の同一オブジェクトを含むSceneの最適化は、ゲーム開発における典型的な課題です。ここではUnity 6でも有効な原則と、すでに非推奨となった手法を整理します。
 
-### **オリジナルドラフトの正確な点**
+### **現在も有効な最適化原則**
 
-1. **マテリアル複製（Material Duplication）のペナルティ：** ドラフトは、オブジェクトごとに別々のマテリアルインスタンスを作成すること（例：`GetComponent<Renderer>().material.color` の使用）がメモリ肥大化（memory bloat）を招き、ドローコールバッチング（draw call batching）を完全に破壊することを正確に指摘しています。[^5] `.material` プロパティにアクセスすると、Unityエンジンはそのマテリアルのクローン（clone）を暗黙的に生成せざるを得なくなり、SRP BatcherやGPU Instancingがこれらのオブジェクトを単一のSetPassコールにまとめる能力を永久に失わせます。[^5]
-2. **`MaterialPropertyBlock` (MPB) のメカニズム：** ドラフトは、MPBがデータオーバーライドバッファ（data override buffer）として機能し、新しいマテリアルクローンを作成せずにレンダラーからGPUへインスタンスごとの（per-instance）プロパティを渡せるという点を正しく特定しています。[^7]
-3. **文字列（String）プロパティと整数識別子（Integer IDs）：** ドラフトは、シェーダープロパティの検索に文字列を使用することで生じる中央処理装置（CPU）の遅延を適切に強調し、ループを最適化するために `Shader.PropertyToID()` 命令で整数識別子を事前キャッシュすることを推奨しています。[^7]
+1. **マテリアル複製（Material Duplication）のペナルティ：** オブジェクトごとに別々のマテリアルインスタンスを作成すること（例：`GetComponent<Renderer>().material.color` の使用）がメモリ肥大化（memory bloat）を招き、ドローコールバッチング（draw call batching）を完全に破壊することを正確に指摘しています。[^5] `.material` プロパティにアクセスすると、Unityエンジンはそのマテリアルのクローン（clone）を暗黙的に生成せざるを得なくなり、SRP BatcherやGPU Instancingがこれらのオブジェクトを単一のSetPassコールにまとめる能力を永久に失わせます。[^5]
+2. **`MaterialPropertyBlock` (MPB) のメカニズム：** MPBがデータオーバーライドバッファ（data override buffer）として機能し、新しいマテリアルクローンを作成せずにレンダラーからGPUへインスタンスごとの（per-instance）プロパティを渡せるという点を正しく特定しています。[^7]
+3. **文字列（String）プロパティと整数識別子（Integer IDs）：** シェーダープロパティの検索に文字列を使用することで生じる中央処理装置（CPU）の遅延を適切に強調し、ループを最適化するために `Shader.PropertyToID()` 命令で整数識別子を事前キャッシュすることを推奨しています。[^7]
 
 ### **重大な誤りと時代遅れのパラダイム**
 
-1. **Unity 6における「AAA標準」としてのMPB：** オリジナルドラフトの最大の欠陥は、MPBがUnity 6における最適な「AAA」ソリューションであると主張している点です。MPBは旧来のBuilt-In Render Pipelineでは標準でしたが、現代のSRPアーキテクチャにおいては破壊的なアンチパターンとして機能します。[^8] GameObjectにMPBを適用すると、そのオブジェクトは即座にSRP Batcherのパイプラインから除外されます。[^10]
-2. **レガシーGPU Instancingへの依存：** ドラフトはMPBがSRP Batcherを壊すことを認め、フォールバックとして従来のGPU Instancingに頼ることを提案しています。技術的には、手動でSRP互換性を解除してInstancingを有効にすることで実現可能ですが、これによりエンジンは高度に最適化されたSRPアーキテクチャをバイパスせざるを得なくなります。[^12]
+1. **Unity 6における「AAA標準」としてのMPB：** よくある誤解として、MPBがUnity 6における最適な「AAA」ソリューションであると主張している点です。MPBは旧来のBuilt-In Render Pipelineでは標準でしたが、現代のSRPアーキテクチャにおいては破壊的なアンチパターンとして機能します。[^8] GameObjectにMPBを適用すると、そのオブジェクトは即座にSRP Batcherのパイプラインから除外されます。[^10]
+2. **レガシーGPU Instancingへの依存：** 従来のガイドではMPBがSRP Batcherを壊すことを前提に、フォールバックとして従来のGPU Instancingに頼ることを提案しています。技術的には、手動でSRP互換性を解除してInstancingを有効にすることで実現可能ですが、これによりエンジンは高度に最適化されたSRPアーキテクチャをバイパスせざるを得なくなります。[^12]
 3. **GPU Resident Drawer (GRD) の見落とし：** Unity 6ではGPU Resident Drawerが導入され、ドローコール生成をコンピュートシェーダー（compute shaders）にオフロードすることでCPU処理コストを最大50%削減します。[^14] `MaterialPropertyBlock` が存在すると、そのGameObjectはGRDへの参加を厳格に禁止されます。[^1] Unity 6でMPBを推奨することは、プロジェクトがエンジンの最も強力な新最適化機能を利用するのを事実上妨げることになります。
 4. **Renderer Shader User Value (RSUV) の欠落：** Unity 6.3 LTSで導入されたRSUVは、単純なオブジェクトごとのバリエーションを処理する際にMPBを直接置き換えるアーキテクチャです。[^15] RSUVを使用すると、SRP BatcherやGPU Resident Drawerを壊すことなく、レンダラーごとに24ビット整数をシェーダーへ渡すことができます。[^3]
 
@@ -86,7 +86,7 @@ MPBをさらに深く分析すると、SRP Batcherを壊すだけでなく、Uni
 
 MPBの誤用に関して最も語られることの少ない影響の1つが、ライトマップ（Lightmap）データの消失です。`new MaterialPropertyBlock()` を作成して `Renderer.SetPropertyBlock()` で割り当てると、渡したプロパティブロックがレンダラーのローカル状態を完全に上書きします。[^24]
 
-オブジェクトがベイク済み（baked）Global Illumination (GI) システムを使用している場合、LightmapのUV座標とLight Probeの係数に関する情報は、そのレンダラー自身のプロパティブロック内に暗黙的に保存されています。[^24] 色を設定する前に `Renderer.GetPropertyBlock(block)` を呼び出さないと、誤ってオブジェクトのライティング情報を完全に消去してしまいます。Long Gil Studioのオリジナルドラフトはこの `GetPropertyBlock` の部分を適切に処理していましたが、数千ものオブジェクトに対してこのAPIを繰り返し呼び出す行為自体が、決して無視できない追加のCPU遅延を生み出します。
+オブジェクトがベイク済み（baked）Global Illumination (GI) システムを使用している場合、LightmapのUV座標とLight Probeの係数に関する情報は、そのレンダラー自身のプロパティブロック内に暗黙的に保存されています。[^24] 色を設定する前に `Renderer.GetPropertyBlock(block)` を呼び出さないと、誤ってオブジェクトのライティング情報を完全に消去してしまいます。`GetPropertyBlock` の部分を適切に処理していても、数千ものオブジェクトに対してこのAPIを繰り返し呼び出す行為自体が、決して無視できない追加のCPU遅延を生み出します。
 
 | 最適化手法 | RAMリークを発生させるか | SRP Batcher互換 | GRD互換 | DOTS互換 | 使用の推奨 |
 | :----------------------------- | :---------------------- | :-------------- | :------ | :------- | :------------------------ |
@@ -214,7 +214,7 @@ Burst Compilerでコンパイルされたバックグラウンドジョブ（Bur
 
 ## **第8部：代替ソリューションの分析 (Alternative Solutions)**
 
-Long Gil Studioのオリジナルドラフトでは、代替の最適化手法についても簡潔に触れられていました。以下の分析ではそれらの実現可能性を確認しつつ、Unity 6エンジンの物理的制約という文脈の中で位置づけます。
+RSUVとDOTSに加え、以下の分析ではUnity 6のアーキテクチャ上の制約を踏まえて代替の最適化手法を評価します。
 
 1. **Vertex Colors（メッシュ頂点カラー）：**
    * *メカニズム：* 3Dメッシュの頂点（vertices）に色データを直接エンコードします。シェーダーはメッシュから `TEXCOORD` または `COLOR` 属性を読み取ります。
@@ -229,9 +229,9 @@ Long Gil Studioのオリジナルドラフトでは、代替の最適化手法�
    * *効果：* 群れアルゴリズム（flocking）やプロシージャルな植生（procedural foliage）などのシステムにおいて莫大なスループットを提供します。[^38]
    * *Unity 6における弱点：* `BatchRendererGroup` APIとGPU Resident Drawerの登場によりこのパフォーマンスが「民主化」され、ほとんどの一般的な開発シナリオにおいて複雑なカリング（culling）や描画発行コードを書く必要がなくなりました。[^19] カスタムの `DrawMeshInstanced` システムを維持管理することは、現在ではGPU Resident Drawerに自動化させるよりも多くのエンジニアリングリソースを消費します。
 
-## **第9部：Long Gil Studio DevLog向けの推奨コンテンツ構成**
+## **第9部：実践クイックリファレンス（VI & EN）**
 
-包括的な技術評価に基づき、以下は全面的に改訂され高度な技術的専門性を備えた、推奨されるDevLog記事の本文です。誤ったMPBアプローチを放棄し、読者をUnity 6の真のアーキテクチャ標準であるRSUVとGPU Resident Drawerへと導きます。
+以下では、RSUVとGPU Resident Drawerを導入する際に参照しやすいよう、要点をベトナム語・英語のバイリンガル形式でまとめています。
 
 ---
 

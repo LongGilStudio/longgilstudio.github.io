@@ -13,24 +13,24 @@ math: true
 
 Przejście na Unity 6 oznacza fundamentalną zmianę architektoniczną w sposobie, w jaki potoki renderowania (*render pipelines*) przetwarzają duże ilości instancjonowanej geometrii. W historii tworzenia gier optymalizacja wielu obiektów współdzielących jeden materiał, ale wymagających indywidualnych wariantów właściwości (takich jak zmiana barwy — *color tints*), zazwyczaj opierała się na interfejsie programowania aplikacji (API) `MaterialPropertyBlock` (MPB) w połączeniu ze standardowym systemem GPU Instancing. Jednak dogłębna analiza Universal Render Pipeline (URP) i High Definition Render Pipeline (HDRP) w Unity 6 pokazuje, że to starsze podejście (*legacy*) nie jest już optymalną ścieżką, a w wielu przypadkach powoduje poważny spadek wydajności.
 
-Ocena dostarczonego szkicu dokumentu dla „Long Gil Studio DevLog” ujawnia mieszankę tradycyjnej teorii optymalizacji, która była trafna w starszych wersjach, oraz poważnego niezrozumienia nowoczesnych funkcji renderowania w Unity 6. W szczególności zalecenie w szkicu dotyczące stosowania `MaterialPropertyBlock` stoi w bezpośredniej sprzeczności z nową technologią **GPU Resident Drawer (GRD)** w Unity 6 oraz leżącym u jej podstaw API **BatchRendererGroup (BRG)**.[^1] Aby osiągnąć maksymalną wydajność renderowania, programiści muszą zastosować **Renderer Shader User Value (RSUV)** lub w pełni przejść na **Data-Oriented Technology Stack (DOTS)**.[^3]
+Starsze nawyki optymalizacyjne nadal sprawdzają się w wcześniejszych wersjach silnika, jednak zalecanie `MaterialPropertyBlock` (MPB) bezpośrednio koliduje z **GPU Resident Drawer (GRD)** w Unity 6 oraz bazowym API **BatchRendererGroup (BRG)**.[^1] Aby osiągnąć maksymalną wydajność renderowania, należy zastosować **Renderer Shader User Value (RSUV)** lub przejść na **Data-Oriented Technology Stack (DOTS)**.[^3]
 
-Niniejszy raport badawczy przedstawia wyczerpującą analizę wąskich gardeł renderowania, mechanizmów działania Scriptable Render Pipeline (SRP) Batchera, systemowych konsekwencji duplikacji materiałów oraz nowoczesnych wzorców wymaganych do osiągnięcia wydajności renderowania klasy AAA w Unity 6. Ponadto raport zawiera poprawiony, profesjonalnie zredagowany artykuł techniczny do publikacji na Long Gil Studio DevLog.
+Ten artykuł techniczny Long Gil Studio analizuje wąskie gardła renderowania, mechanizm działania Scriptable Render Pipeline (SRP) Batcher, skutki duplikowania materiałów oraz nowoczesne wzorce potrzebne do osiągnięcia wydajności klasy AAA w Unity 6.
 
-## **Część I: Techniczna ocena oryginalnego szkicu Long Gil Studio**
+## **Część I: Starsze podejścia a architektura Unity 6**
 
-Pierwotny szkic przedstawia bardzo konkretny problem renderowania: optymalizację sceny (*Scene*) zawierającej niezliczoną liczbę identycznych obiektów współdzielących pojedynczy materiał, lecz wymagających indywidualnych modyfikacji koloru. Szkic trafnie identyfikuje błędne wzorce projektowe (*anti-patterns*), ale wskazuje rozwiązanie, które obniża wydajność w kontekście architektury Unity 6.
+Klasycznym problemem renderowania jest optymalizacja sceny zawierającej niezliczone identyczne obiekty współdzielące jeden materiał, ale wymagające indywidualnych wariantów kolorystycznych. Poniżej oddzielamy zasady wciąż aktualne od przestarzałych wzorców w Unity 6.
 
-### **Trafne punkty oryginalnego szkicu**
+### **Zasady wciąż aktualne**
 
-1. **Kara za duplikację materiałów (Material Duplication):** Szkic słusznie zauważa, że tworzenie oddzielnych instancji materiału dla każdego obiektu (np. poprzez `GetComponent<Renderer>().material.color`) prowadzi do rozrostu pamięci (*memory bloat*) i całkowicie niszczy grupowanie wywołań rysowania (*draw call batching*).[^5] Odwołanie się do właściwości `.material` zmusza silnik Unity do cichego sklonowania tego materiału, trwale odbierając systemom SRP Batcher lub GPU Instancing możliwość zgrupowania tych obiektów w ramach jednego wywołania SetPass.[^5]
-2. **Mechanizm MaterialPropertyBlock (MPB):** Szkic poprawnie określa, że MPB działa jak bufor nadpisujący dane (*data override buffer*), pozwalając rendererowi przekazywać właściwości dla poszczególnych instancji (*per-instance*) do GPU bez tworzenia nowej kopii materiału.[^7]
-3. **Właściwości tekstowe (String) a identyfikatory całkowite (Integer IDs):** Szkic trafnie podkreśla opóźnienia po stronie jednostki centralnej (CPU) wynikające z używania łańcuchów znaków do wyszukiwania właściwości shadera, opowiadając się za wcześniejszą inicjalizacją identyfikatorów całkowitych za pomocą `Shader.PropertyToID()` w celu optymalizacji pętli.[^7]
+1. **Kara za duplikację materiałów (Material Duplication):** Nadal prawdą jest, że tworzenie oddzielnych instancji materiału dla każdego obiektu (np. poprzez `GetComponent<Renderer>().material.color`) prowadzi do rozrostu pamięci (*memory bloat*) i całkowicie niszczy grupowanie wywołań rysowania (*draw call batching*).[^5] Odwołanie się do właściwości `.material` zmusza silnik Unity do cichego sklonowania tego materiału, trwale odbierając systemom SRP Batcher lub GPU Instancing możliwość zgrupowania tych obiektów w ramach jednego wywołania SetPass.[^5]
+2. **Mechanizm MaterialPropertyBlock (MPB):** MPB działa jak bufor nadpisujący dane (*data override buffer*), pozwalając rendererowi przekazywać właściwości dla poszczególnych instancji (*per-instance*) do GPU bez tworzenia nowej kopii materiału.[^7]
+3. **Właściwości tekstowe (String) a identyfikatory całkowite (Integer IDs):** Warto podkreślić opóźnienia po stronie jednostki centralnej (CPU) wynikające z używania łańcuchów znaków do wyszukiwania właściwości shadera, opowiadając się za wcześniejszą inicjalizacją identyfikatorów całkowitych za pomocą `Shader.PropertyToID()` w celu optymalizacji pętli.[^7]
 
 ### **Poważne nieścisłości i przestarzałe paradygmaty**
 
-1. **MPB jako „standard AAA” w Unity 6:** Najpoważniejszym błędem oryginalnego szkicu jest twierdzenie, że MPB stanowi optymalne rozwiązanie „AAA” dla Unity 6. Choć MPB był standardem w Built-In Render Pipeline (starszej architekturze), w nowoczesnych architekturach SRP działa jak czynnik destrukcyjny.[^8] Zastosowanie MPB na obiekcie GameObject natychmiast wyklucza ten obiekt z potoku SRP Batchera.[^10]
-2. **Poleganie na starszym GPU Instancing:** Szkic przyznaje, że MPB łamie SRP Batcher i proponuje wykorzystanie tradycyjnego GPU Instancing jako rozwiązania awaryjnego. Choć technicznie jest to możliwe przez ręczne zerwanie zgodności z SRP i włączenie Instancingu, zmusza to silnik do ominięcia wysoce zoptymalizowanej architektury SRP.[^12]
+1. **MPB jako „standard AAA” w Unity 6:** Częstym błędem jest twierdzenie, że MPB stanowi optymalne rozwiązanie „AAA” dla Unity 6. Choć MPB był standardem w Built-In Render Pipeline (starszej architekturze), w nowoczesnych architekturach SRP działa jak czynnik destrukcyjny.[^8] Zastosowanie MPB na obiekcie GameObject natychmiast wyklucza ten obiekt z potoku SRP Batchera.[^10]
+2. **Poleganie na starszym GPU Instancing:** Starsze poradniki godzą się na to, że MPB łamie SRP Batcher, i proponują wykorzystanie tradycyjnego GPU Instancing jako rozwiązania awaryjnego. Choć technicznie jest to możliwe przez ręczne zerwanie zgodności z SRP i włączenie Instancingu, zmusza to silnik do ominięcia wysoce zoptymalizowanej architektury SRP.[^12]
 3. **Pominięcie GPU Resident Drawer (GRD):** Unity 6 wprowadza GPU Resident Drawer — system przenoszący generowanie wywołań rysowania (*draw calls*) do *compute shaderów*, co redukuje narzut CPU nawet o 50%.[^14] Obecność `MaterialPropertyBlock` kategorycznie zabrania obiektowi GameObject udziału w GRD.[^1] Zalecanie MPB w Unity 6 w praktyce uniemożliwia projektom korzystanie z najpotężniejszej nowej funkcji optymalizacyjnej silnika.
 4. **Brak wzmianki o Renderer Shader User Value (RSUV):** Wprowadzony w Unity 6.3 LTS mechanizm RSUV stanowi bezpośredni architektoniczny zamiennik MPB przy obsłudze prostych wariantów dla poszczególnych obiektów.[^15] RSUV pozwala przekazać do shadera 24-bitową liczbę całkowitą dla każdego renderera bez łamania SRP Batchera ani GPU Resident Drawera.[^3]
 
@@ -86,7 +86,7 @@ Głębsza analiza MPB pokazuje, że nie tylko łamie ono SRP Batcher, ale powodu
 
 Jedną z najrzadziej wspominanych konsekwencji niewłaściwego użycia MPB jest skasowanie danych Lightmap. Gdy tworzysz `new MaterialPropertyBlock()` i przypisujesz go przez `Renderer.SetPropertyBlock()`, przekazany blok właściwości całkowicie nadpisuje lokalny stan renderera.[^24]
 
-Jeśli obiekt korzysta z wypalonego (*baked*) systemu Global Illumination (GI), informacje o współrzędnych UV mapy oświetlenia (*Lightmap*) oraz współczynnikach *Light Probe* są przechowywane niejawnie właśnie w bloku właściwości renderera.[^24] Jeśli przed ustawieniem koloru nie wywołasz `Renderer.GetPropertyBlock(block)`, przypadkowo wymażesz dane oświetlenia obiektu. Choć oryginalny szkic Long Gil Studio poprawnie obsłużył `GetPropertyBlock`, samo wielokrotne wywoływanie tego API dla tysięcy obiektów wprowadza niemałe dodatkowe opóźnienie CPU.
+Jeśli obiekt korzysta z wypalonego (*baked*) systemu Global Illumination (GI), informacje o współrzędnych UV mapy oświetlenia (*Lightmap*) oraz współczynnikach *Light Probe* są przechowywane niejawnie właśnie w bloku właściwości renderera.[^24] Jeśli przed ustawieniem koloru nie wywołasz `Renderer.GetPropertyBlock(block)`, przypadkowo wymażesz dane oświetlenia obiektu. Nawet przy poprawnej obsłudze `GetPropertyBlock`, samo wielokrotne wywoływanie tego API dla tysięcy obiektów wprowadza niemałe dodatkowe opóźnienie CPU.
 
 | Technika optymalizacji | Powoduje wyciek RAM | Zgodność z SRP Batcher | Zgodność z GRD | Zgodność z DOTS | Zalecane zastosowanie |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -214,7 +214,7 @@ Modyfikowanie wartości komponentów encji za pomocą zadań działających w tl
 
 ## **Część VIII: Analiza rozwiązań alternatywnych (Alternative Solutions)**
 
-Oryginalny szkic Long Gil Studio krótko wspominał o alternatywnych technikach optymalizacji. Poniższa analiza potwierdza ich przydatność, umieszczając je jednak w ramach fizycznych ograniczeń silnika Unity 6.
+Oprócz RSUV i DOTS poniższa analiza ocenia alternatywne techniki optymalizacji w kontekście ograniczeń architektonicznych Unity 6.
 
 1. **Vertex Colors (Kolory wierzchołków siatki):**
    * *Mechanizm:* Kodowanie danych koloru bezpośrednio w wierzchołkach (*vertices*) siatki 3D. Shader odczytuje z siatki atrybut `TEXCOORD` lub `COLOR`.
@@ -229,9 +229,9 @@ Oryginalny szkic Long Gil Studio krótko wspominał o alternatywnych technikach 
    * *Skuteczność:* Zapewnia ogromną wydajność w systemach takich jak algorytmy stadne (*flocking*) czy proceduralna roślinność (*procedural foliage*).[^38]
    * *Słabość w Unity 6:* Wprowadzenie API `BatchRendererGroup` oraz GPU Resident Drawer „zdemokratyzowało” tę wydajność, eliminując konieczność ręcznego pisania złożonego kodu *cullingu* i zlecania rysowania w większości typowych scenariuszy.[^19] Utrzymywanie własnego potoku `DrawMeshInstanced` pochłania obecnie więcej zasobów inżynieryjnych niż zautomatyzowanie tego przez GPU Resident Drawer.
 
-## **Część IX: Proponowana struktura treści dla Long Gil Studio DevLog**
+## **Część IX: Szybkie podsumowanie praktyczne (VI & EN)**
 
-Na podstawie kompleksowej oceny technicznej poniższy tekst stanowi proponowany, całkowicie przeredagowany artykuł DevLog prezentujący wysoki poziom profesjonalizmu inżynieryjnego. Odrzuca on wadliwą metodę MPB i kieruje czytelników ku prawdziwym standardom architektonicznym Unity 6: RSUV oraz GPU Resident Drawer.
+Poniższa sekcja zestawia najważniejsze wskazówki w zwięzłym dwujęzycznym skrócie ułatwiającym wdrożenie RSUV oraz GPU Resident Drawer.
 
 ---
 

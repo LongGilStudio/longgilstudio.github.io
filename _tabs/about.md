@@ -40,6 +40,8 @@ Follow our development progress, read technical devlogs, and connect with Long G
 - 💬 **Discord:** [Join our Community Server](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Press Kit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**View all official links →**](https://longgilstudio.com/links)
 
@@ -81,6 +83,8 @@ Theo dõi tiến độ phát triển, tham gia thảo luận và trải nghiệm
 - 💬 **Discord:** [Tham gia máy chủ](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Press Kit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Xem tất cả liên kết →**](https://longgilstudio.com/links)
 
@@ -122,6 +126,8 @@ Suivez l'avancement du développement, lisez nos devlogs techniques et connectez
 - 💬 **Discord :** [Rejoindre le serveur communautaire](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube :** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Site web :** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld :** [gilongworld.com](https://gilongworld.com)
+- 📰 **Kit Presse :** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Voir tous les liens officiels →**](https://longgilstudio.com/links)
 
@@ -163,6 +169,8 @@ Segui i progressi dello sviluppo, leggi i devlog tecnici ed entra in contatto co
 - 💬 **Discord:** [Unisciti al server della community](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Sito web:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Press Kit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Vedi tutti i link ufficiali →**](https://longgilstudio.com/links)
 
@@ -204,6 +212,8 @@ Verfolge unseren Entwicklungsfortschritt, lies technische Devlogs und vernetze d
 - 💬 **Discord:** [Unserem Community-Server beitreten](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Pressekit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Alle offiziellen Links ansehen →**](https://longgilstudio.com/links)
 
@@ -245,6 +255,8 @@ Sigue nuestro progreso de desarrollo, lee los devlogs técnicos y conecta con Lo
 - 💬 **Discord:** [Únete a nuestro servidor de comunidad](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Sitio web:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Kit de Prensa:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Ver todos los enlaces oficiales →**](https://longgilstudio.com/links)
 
@@ -286,6 +298,8 @@ Zajmij i spersonalizuj własne sanktuarium. Zaczynając od surowego terenu, zbie
 - 💬 **Discord:** [Dołącz do serwera społeczności](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Strona www:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Press Kit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Zobacz wszystkie oficjalne linki →**](https://longgilstudio.com/links)
 
@@ -327,6 +341,8 @@ Acompanhe nosso progresso de desenvolvimento, leia devlogs técnicos e conecte-s
 - 💬 **Discord:** [Entre no nosso servidor da comunidade](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Site:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Press Kit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Ver todos os links oficiais →**](https://longgilstudio.com/links)
 
@@ -368,6 +384,8 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 - 💬 **Discord:** [Adira ao nosso servidor da comunidade](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Press Kit:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Ver todas as ligações oficiais →**](https://longgilstudio.com/links)
 
@@ -409,6 +427,8 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 - 💬 **Discord:** [커뮤니티 서버 참여하기](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **웹사이트:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **프레스 키트:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**모든 공식 링크 보기 →**](https://longgilstudio.com/links)
 
@@ -450,6 +470,8 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 - 💬 **Discord:** [Присоединиться к серверу сообщества](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Веб-сайт:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Пресс-кит:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Посмотреть все официальные ссылки →**](https://longgilstudio.com/links)
 
@@ -491,6 +513,8 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 - 💬 **Discord:** [コミュニティサーバーに参加](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Webサイト:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **プレスキット：** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**すべての公式リンクを見る →**](https://longgilstudio.com/links)
 
@@ -532,6 +556,8 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 - 💬 **Discord:** [Topluluk Sunucumuza Katılın](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Web Sitesi:** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld:** [gilongworld.com](https://gilongworld.com)
+- 📰 **Basın Kiti:** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**Tüm resmi bağlantıları görüntüle →**](https://longgilstudio.com/links)
 
@@ -573,6 +599,8 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 - 💬 **Discord：** [加入社区服务器](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube：** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **官方网站：** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld：** [gilongworld.com](https://gilongworld.com)
+- 📰 **媒体资料包：** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**查看所有官方链接 →**](https://longgilstudio.com/links)
 
@@ -614,6 +642,8 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 - 💬 **Discord：** [加入社群伺服器](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube：** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **官方網站：** [longgilstudio.com](https://longgilstudio.com)
+- 🎮 **GilongWorld：** [gilongworld.com](https://gilongworld.com)
+- 📰 **媒體資料包：** [longgilstudio.com/press-kit](https://longgilstudio.com/press-kit/)
 
 > 🔗 [**查看所有官方連結 →**](https://longgilstudio.com/links)
 
