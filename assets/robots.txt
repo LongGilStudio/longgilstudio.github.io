@@ -20,6 +20,7 @@ User-agent: Meta-ExternalFetcher
 User-agent: Amzn-SearchBot
 User-agent: Amzn-User
 User-agent: DuckAssistBot
+User-agent: YouBot
 User-agent: Applebot
 Allow: /
 
@@ -35,7 +36,9 @@ User-agent: Bytespider
 User-agent: Coherebot
 Disallow: /
 
-# Bandwidth-heavy SEO scrapers (same list as longgilstudio.com)
+# Spam bots and bandwidth-heavy SEO scrapers (same list as longgilstudio.com)
+User-agent: 360Spider
+User-agent: A6-Indexer
 User-agent: AhrefsBot
 User-agent: SemrushBot
 User-agent: DotBot
