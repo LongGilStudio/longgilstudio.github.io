@@ -8,6 +8,9 @@ theme: jekyll-theme-chirpy
 # otherwise, the layout language will use the default value of 'en'.
 lang: en
 
+# Default og:locale; posts get theirs from `lang` in _plugins/og-locale-hook.rb
+locale: en_US
+
 # Change to your timezone › https://zones.arilyn.cc
 timezone: Asia/Ho_Chi_Minh
 
