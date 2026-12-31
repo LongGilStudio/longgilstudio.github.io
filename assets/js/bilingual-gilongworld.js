@@ -1075,15 +1075,11 @@
           "</div>" +
         "</div>";
 
-      // Insert right before References heading in any of the 15 languages, or before .footnotes, or at end of .content
+      // Insert right before References heading in any of the 15 languages, or before .footnotes, or at end of .content.
+      // Only the last h2 counts: body headings can contain the same words ("sin pérdida de referencias").
       var headings = contentEl.querySelectorAll("h2");
-      var refHeading = null;
-      headings.forEach(function (h2) {
-        if (refHeading) return;
-        if (isReferenceHeading(h2.textContent)) {
-          refHeading = h2;
-        }
-      });
+      var lastHeading = headings.length ? headings[headings.length - 1] : null;
+      var refHeading = lastHeading && isReferenceHeading(lastHeading.textContent) ? lastHeading : null;
 
       var footnotesEl = contentEl.querySelector(".footnotes");
       if (refHeading) {
