@@ -15,7 +15,7 @@ Discover **GilongWorld** — an ambitious Sci-Fi Action RPG set across uncharted
 Chart the unknown and write your own story of survival and return.
 
 > 🎮 [**Wishlist GilongWorld on Steam now!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=en)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=en)
 >
 > ![GilongWorld on Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -36,7 +36,7 @@ Claim and customize your own sanctuary. Starting from raw terrain, gather resour
 Follow our development progress, read technical devlogs, and connect with Long Gil Studio:
 
 - 🎮 **Steam:** [Wishlist GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=en)
-  - 🔗 Steam Store: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam Store: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=en)
 - 💬 **Discord:** [Join our Community Server](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
@@ -58,7 +58,7 @@ Khám phá **GilongWorld** - tựa game Hành động Nhập vai (Action RPG) b�
 Khám phá những vùng đất vô định và viết nên câu chuyện trở về của riêng bạn.
 
 > 🎮 [**Wishlist GilongWorld trên Steam ngay!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=vi)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=vi)
 >
 > ![GilongWorld trên Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -79,7 +79,7 @@ Thiết lập và cá nhân hóa nơi trú ẩn của riêng bạn. Từ một v
 Theo dõi tiến độ phát triển, tham gia thảo luận và trải nghiệm game tại các kênh chính thức của Long Gil Studio:
 
 - 🎮 **Steam:** [Wishlist GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=vi)
-  - 🔗 Link Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Link Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=vi)
 - 💬 **Discord:** [Tham gia máy chủ](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
@@ -101,7 +101,7 @@ Découvrez **GilongWorld** — un Action-RPG de science-fiction ambitieux se dé
 Explorez l'inconnu et écrivez votre propre histoire de survie et de retour.
 
 > 🎮 [**Ajoutez GilongWorld à votre liste de souhaits Steam !**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=fr)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=fr)
 >
 > ![GilongWorld sur Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -122,7 +122,7 @@ Revendiquez et personnalisez votre propre sanctuaire. À partir d'un terrain bru
 Suivez l'avancement du développement, lisez nos devlogs techniques et connectez-vous avec Long Gil Studio :
 
 - 🎮 **Steam :** [Liste de souhaits GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=fr)
-  - 🔗 Page Steam : <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Page Steam : [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=fr)
 - 💬 **Discord :** [Rejoindre le serveur communautaire](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube :** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Site web :** [longgilstudio.com](https://longgilstudio.com)
@@ -144,7 +144,7 @@ Scopri **GilongWorld** — un ambizioso Action-RPG fantascientifico ambientato s
 Esplora l'ignoto e scrivi la tua storia di sopravvivenza e ritorno.
 
 > 🎮 [**Aggiungi GilongWorld alla Lista dei desideri su Steam!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=it)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=it)
 >
 > ![GilongWorld su Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -165,7 +165,7 @@ Rivendica e personalizza il tuo santuario. Partendo da un terreno grezzo, raccog
 Segui i progressi dello sviluppo, leggi i devlog tecnici ed entra in contatto con Long Gil Studio:
 
 - 🎮 **Steam:** [Lista dei desideri GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=it)
-  - 🔗 Negozio Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Negozio Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=it)
 - 💬 **Discord:** [Unisciti al server della community](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Sito web:** [longgilstudio.com](https://longgilstudio.com)
@@ -187,7 +187,7 @@ Entdecke **GilongWorld** — ein ambitioniertes Sci-Fi-Action-RPG auf unerforsch
 Kartografiere das Unbekannte und schreibe deine eigene Geschichte von Überleben und Rückkehr.
 
 > 🎮 [**GilongWorld jetzt auf die Steam-Wunschliste setzen!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=de)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=de)
 >
 > ![GilongWorld auf Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -208,7 +208,7 @@ Beanspruche und gestalte dein eigenes Refugium. Beginne auf unberührtem Terrain
 Verfolge unseren Entwicklungsfortschritt, lies technische Devlogs und vernetze dich mit Long Gil Studio:
 
 - 🎮 **Steam:** [GilongWorld auf die Wunschliste](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=de)
-  - 🔗 Steam-Shop: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam-Shop: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=de)
 - 💬 **Discord:** [Unserem Community-Server beitreten](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
@@ -230,7 +230,7 @@ Descubre **GilongWorld** — un ambicioso Action-RPG de ciencia ficción ambient
 Traza lo desconocido y escribe tu propia historia de supervivencia y regreso.
 
 > 🎮 [**¡Añade GilongWorld a tu lista de deseados en Steam ahora!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=es)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=es)
 >
 > ![GilongWorld en Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -251,7 +251,7 @@ Reclama y personaliza tu propio santuario. Partiendo de un terreno virgen, reún
 Sigue nuestro progreso de desarrollo, lee los devlogs técnicos y conecta con Long Gil Studio:
 
 - 🎮 **Steam:** [Lista de deseados de GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=es)
-  - 🔗 Tienda de Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Tienda de Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=es)
 - 💬 **Discord:** [Únete a nuestro servidor de comunidad](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Sitio web:** [longgilstudio.com](https://longgilstudio.com)
@@ -273,7 +273,7 @@ Odkryj **GilongWorld** — ambitne Sci-Fi Action-RPG osadzone na niezbadanych ob
 Wytycz szlak w nieznane i napisz własną historię przetrwania oraz powrotu.
 
 > 🎮 [**Dodaj GilongWorld do listy życzeń na Steam już teraz!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=pl)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=pl)
 >
 > ![GilongWorld na Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -294,7 +294,7 @@ Zajmij i spersonalizuj własne sanktuarium. Zaczynając od surowego terenu, zbie
 Śledź postępy prac, czytaj techniczne devlogi i dołącz do społeczności Long Gil Studio:
 
 - 🎮 **Steam:** [Lista życzeń GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=pl)
-  - 🔗 Sklep Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Sklep Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=pl)
 - 💬 **Discord:** [Dołącz do serwera społeczności](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Strona www:** [longgilstudio.com](https://longgilstudio.com)
@@ -316,7 +316,7 @@ Descubra **GilongWorld** — um ambicioso Action-RPG de ficção científica amb
 Desbrave o desconhecido e escreva sua própria história de sobrevivência e retorno.
 
 > 🎮 [**Adicione GilongWorld à sua Lista de Desejos no Steam agora!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=pt-BR)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=pt-BR)
 >
 > ![GilongWorld no Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -337,7 +337,7 @@ Reivindique e personalize seu próprio santuário. Partindo de um terreno bruto,
 Acompanhe nosso progresso de desenvolvimento, leia devlogs técnicos e conecte-se com o Long Gil Studio:
 
 - 🎮 **Steam:** [Lista de Desejos GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=pt-BR)
-  - 🔗 Loja Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Loja Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=pt-BR)
 - 💬 **Discord:** [Entre no nosso servidor da comunidade](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Site:** [longgilstudio.com](https://longgilstudio.com)
@@ -359,7 +359,7 @@ Descubra **GilongWorld** — um ambicioso Action-RPG de ficção científica pas
 Mapeie o desconhecido e escreva a sua própria história de sobrevivência e regresso.
 
 > 🎮 [**Adicione GilongWorld à sua Lista de Desejos no Steam agora!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=pt-PT)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=pt-PT)
 >
 > ![GilongWorld no Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -380,7 +380,7 @@ Reivindique e personalize o seu próprio santuário. A partir de terreno bruto, 
 Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligue-se ao Long Gil Studio:
 
 - 🎮 **Steam:** [Lista de Desejos GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=pt-PT)
-  - 🔗 Loja Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Loja Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=pt-PT)
 - 💬 **Discord:** [Adira ao nosso servidor da comunidade](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Website:** [longgilstudio.com](https://longgilstudio.com)
@@ -402,7 +402,7 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 미지의 영역을 개척하고 생존과 귀환에 관한 자신만의 이야기를 써 내려가세요.
 
 > 🎮 [**지금 Steam에서 GilongWorld를 찜하기 하세요!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=ko)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=ko)
 >
 > ![Steam의 GilongWorld](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -423,7 +423,7 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 개발 진행 상황을 확인하고 기술 개발일지를 읽으며 Long Gil Studio와 소통하세요:
 
 - 🎮 **Steam:** [GilongWorld 찜하기](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=ko)
-  - 🔗 Steam 상점: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam 상점: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=ko)
 - 💬 **Discord:** [커뮤니티 서버 참여하기](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **웹사이트:** [longgilstudio.com](https://longgilstudio.com)
@@ -445,7 +445,7 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 Нанесите неизведанное на карту и напишите собственную историю выживания и возвращения.
 
 > 🎮 [**Добавьте GilongWorld в список желаемого Steam прямо сейчас!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=ru)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=ru)
 >
 > ![GilongWorld в Steam](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -466,7 +466,7 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 Следите за ходом разработки, читайте технические девлоги и общайтесь с Long Gil Studio:
 
 - 🎮 **Steam:** [Список желаемого GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=ru)
-  - 🔗 Страница в Steam: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Страница в Steam: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=ru)
 - 💬 **Discord:** [Присоединиться к серверу сообщества](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Веб-сайт:** [longgilstudio.com](https://longgilstudio.com)
@@ -488,7 +488,7 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 未知の領域を切り拓き、あなた自身の「生存と帰還」の物語を紡いでください。
 
 > 🎮 [**今すぐ Steam で GilongWorld をウィッシュリストに追加！**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=ja)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=ja)
 >
 > ![Steam の GilongWorld](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -509,7 +509,7 @@ Acompanhe o nosso progresso de desenvolvimento, leia os devlogs técnicos e ligu
 開発の進捗をフォローし、技術 devlog を読み、Long Gil Studio とつながりましょう：
 
 - 🎮 **Steam:** [GilongWorld ウィッシュリスト](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=ja)
-  - 🔗 Steam ストア: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam ストア: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=ja)
 - 💬 **Discord:** [コミュニティサーバーに参加](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Webサイト:** [longgilstudio.com](https://longgilstudio.com)
@@ -531,7 +531,7 @@ Keşfedilmemiş uzaylı dünyalarda geçen iddialı bir Bilim Kurgu Aksiyon RPG 
 Bilinmeyeni haritalayın ve kendi hayatta kalma ve geri dönüş hikâyenizi yazın.
 
 > 🎮 [**GilongWorld'ü şimdi Steam İstek Listenize ekleyin!**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=tr)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=tr)
 >
 > ![Steam'de GilongWorld](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -552,7 +552,7 @@ Kendi sığınağınızı sahiplenin ve özelleştirin. Ham araziden başlayarak
 Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve Long Gil Studio ile bağlantı kurun:
 
 - 🎮 **Steam:** [GilongWorld İstek Listesi](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=tr)
-  - 🔗 Steam Mağazası: <https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam Mağazası: [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=tr)
 - 💬 **Discord:** [Topluluk Sunucumuza Katılın](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube:** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **Web Sitesi:** [longgilstudio.com](https://longgilstudio.com)
@@ -574,7 +574,7 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 绘制未知疆域的版图，书写属于你自己的生存与归途传奇。
 
 > 🎮 [**立即将 GilongWorld 加入 Steam 愿望单！**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=zh-CN)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=zh-CN)
 >
 > ![Steam 上的 GilongWorld](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -595,7 +595,7 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 关注我们的开发进度、阅读技术开发日志，并与 Long Gil Studio 保持联系：
 
 - 🎮 **Steam：** [将 GilongWorld 加入愿望单](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=zh-CN)
-  - 🔗 Steam 商店页：<https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam 商店页：[https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=zh-CN)
 - 💬 **Discord：** [加入社区服务器](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube：** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **官方网站：** [longgilstudio.com](https://longgilstudio.com)
@@ -617,7 +617,7 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 繪製未知疆域的版圖，書寫屬於你自己的生存與歸途傳奇。
 
 > 🎮 [**立即將 GilongWorld 加入 Steam 願望清單！**](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_page&utm_content=zh-TW)
-> 🔗 <https://store.steampowered.com/app/4615990/GilongWorld>
+> 🔗 [https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=zh-TW)
 >
 > ![Steam 上的 GilongWorld](/assets/img/steam/Header_Capsule_920x430.png)
 
@@ -638,7 +638,7 @@ Geliştirme sürecimizi takip edin, teknik geliştirici günlüklerini okuyun ve
 關注我們的開發進度、閱讀技術開發日誌，並與 Long Gil Studio 保持聯繫：
 
 - 🎮 **Steam：** [將 GilongWorld 加入願望清單](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=referral&utm_campaign=about_links&utm_content=zh-TW)
-  - 🔗 Steam 商店頁面：<https://store.steampowered.com/app/4615990/GilongWorld>
+  - 🔗 Steam 商店頁面：[https://store.steampowered.com/app/4615990/GilongWorld](https://store.steampowered.com/app/4615990/GilongWorld?utm_source=devlog&utm_medium=about&utm_campaign=wishlist&utm_content=zh-TW)
 - 💬 **Discord：** [加入社群伺服器](https://discord.gg/DbzpYe5T2P)
 - 📺 **YouTube：** [@LongGilStudio](https://www.youtube.com/@LongGilStudio)
 - 🌐 **官方網站：** [longgilstudio.com](https://longgilstudio.com)

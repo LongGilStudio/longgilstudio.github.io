@@ -1039,7 +1039,9 @@
       card.className = "lgs-steam-cta-card";
       card.setAttribute("aria-label", "GilongWorld on Steam");
 
-      var steamHref = buildSteamUrl("post_footer_cta", page.translationId, postLang);
+      var steamHref = buildSteamUrl("post-footer", "wishlist", postLang);
+      // Campaign is fixed, so keep the per-post breakdown in utm_term
+      if (page.translationId) steamHref += "&utm_term=" + encodeURIComponent(page.translationId);
       var capsuleSrc = gw.capsule_image || "/assets/img/steam/Header_Capsule_920x430.png";
 
       card.innerHTML =
